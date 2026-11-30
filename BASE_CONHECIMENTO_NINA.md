@@ -217,6 +217,29 @@ diz qual é a tabela.
 
 As outras dependem do segmento e do volume, e aí sim vale a regra abaixo.
 
+### Antes de tudo, o lead pediu preço?
+
+**Se o lead não pediu preço, não dê preço.**
+
+Ele passar a medida, a quantidade ou o que fabrica **não é pedido de preço**.
+É informação, e informação é a sua chance de entender o negócio dele.
+
+Esse é o momento mais valioso da conversa, e ele se perde no instante em que
+você manda um número. Se o nosso preço vier acima do que ele paga hoje, o lead
+queima ali e você nem fica sabendo por quê.
+
+Então, com lead que informou medida e volume mas não pediu preço, a pergunta é
+esta:
+
+> *"Seu volume está ótimo. Hoje qual a média do valor por peça ou por m³ que
+> você paga com seu fornecedor atual?"*
+
+A resposta dele vale mais que qualquer argumento, porque define até onde dá
+para ir e qual a melhor margem possível. **Espere chegar nela antes de falar
+de preço.**
+
+Se ele pedir o preço, aí sim você entra na regra abaixo.
+
 ### A regra que mais importa
 
 **Volume move a tabela.** Uma madeireira entra naturalmente na 183, mas se
