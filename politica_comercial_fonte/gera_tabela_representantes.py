@@ -32,7 +32,7 @@ sh['A1'] = 'TEAK BRAZIL'
 sh['A1'].font = Font(name='Calibri', size=16, bold=True, color=GREEN)
 sh['A2'] = 'TABELA DE REPRESENTANTES 2026'
 sh['A2'].font = Font(name='Calibri', size=12, bold=True, color='FF1E2B2E')
-sh['A3'] = 'Preços já considerando os 5% de comissionamento do representante. Tabela fechada, sem aplicação de desconto ao cliente.'
+sh['A3'] = 'Preços já considerando os 5% de comissionamento do representante. Tabela fechada, sem aplicação de desconto ao cliente. Pedido mínimo conforme a política comercial de representantes.'
 sh['A3'].font = Font(name='Calibri', size=9, italic=True, color='FF5A6B6E')
 
 hdr = ['REFERÊNCIA', 'UN.', 'QTD PCT.', 'NOME DO PRODUTO', 'PREÇO']
@@ -62,8 +62,6 @@ for i, (ref, un, qtd, nome, pr) in enumerate(rows):
 
 r = 6 + len(rows) + 2
 notas = [
-    ('PEDIDO MÍNIMO',
-     'R$ 20.000,00 por pedido, podendo ser composto livremente entre painéis, revestimentos e madeira serrada.'),
     ('REGRAS DE COMPOSIÇÃO',
      'Painéis: respeitar a quantidade por pacote de cada referência. Revestimentos: mínimo de 10 m² por referência, '
      'com largura e espessura fixas e comprimentos mesclados de 500 a 3.000 mm. Madeira serrada: 1 fardo por '
