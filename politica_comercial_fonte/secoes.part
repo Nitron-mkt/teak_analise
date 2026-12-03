@@ -64,9 +64,9 @@
   <table>
     <thead><tr><th>Pedido na tabela</th><th class="r">Comissão</th><th class="r">Valor da comissão</th></tr></thead>
     <tbody>
-      <tr><td>R$ 5.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 250,00</strong></td></tr>
-      <tr><td>R$ 10.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 500,00</strong></td></tr>
-      <tr><td>R$ 25.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 1.250,00</strong></td></tr>
+      <tr><td>R$ 20.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 1.000,00</strong></td></tr>
+      <tr><td>R$ 30.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 1.500,00</strong></td></tr>
+      <tr><td>R$ 40.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 2.000,00</strong></td></tr>
       <tr><td>R$ 50.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 2.500,00</strong></td></tr>
     </tbody>
   </table>
@@ -114,12 +114,11 @@
   <p>O pedido mínimo do canal de representação é de <strong>R$ 20.000,00 por pedido</strong>.</p>
   <p>Esse valor pode ser composto <strong>livremente entre as linhas</strong>, misturando painéis, revestimentos e madeira serrada no mesmo pedido, sem mínimo por linha.</p>
   <div class="note">
-    <div class="lbl">Regras de composição que continuam valendo</div>
+    <div class="lbl">Regras de composição de embalagem e produção</div>
     <strong>Painéis.</strong> Respeitar a quantidade por pacote de cada referência.<br>
-    <strong>Revestimentos.</strong> Mínimo de 10 m² por referência, com largura e espessura fixas e comprimentos mesclados de 500 a 3.000 mm.<br>
-    <strong>Madeira serrada.</strong> 1 fardo por espessura e comprimento fixos.
+    <strong>Revestimentos.</strong> Múltiplo de 10 m² por referência, com largura e espessura fixas e comprimentos variados de 500 a 3.000 mm.<br>
+    <strong>Madeira serrada.</strong> 1 fardo por espessura e comprimento fixos, com larguras variadas conforme composição do estoque.
   </div>
-  <p>Essas três regras são de <strong>embalagem e produção</strong>, não de faturamento. O mínimo comercial é um só, e é o valor do pedido.</p>
 </section>
 
 <section>
@@ -134,7 +133,7 @@
   </table>
   <div class="note">
     <div class="lbl">Antes de informar a condição</div>
-    O representante deve sempre solicitar o <strong>endereço completo com CEP</strong>. A distância não se define pelo DDD, e destinos em ilha dependem de balsa e não entram no raio.
+    O representante deve sempre solicitar o <strong>endereço completo com CEP</strong>. Destinos em ilhas que dependem de balsa não entram no raio.
   </div>
   <p>O frete <strong>não integra a base de cálculo da comissão</strong>, conforme a seção 4.</p>
 </section>
