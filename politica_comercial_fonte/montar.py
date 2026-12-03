@@ -2,7 +2,13 @@
 import io, re, json, sys, os
 
 D = os.path.dirname(os.path.abspath(__file__))
-HEAD = ('<div class="rh"><div class="mark">Teak<span class="k">B</span>razil</div>'
+KMARK = ('<svg class="kmark" viewBox="0 0 112 150" aria-hidden="true">'
+         '<rect x="0" y="0" width="20" height="150" fill="currentColor"/>'
+         '<path d="M28 116 L92 30 L112 30 L48 116 Z" fill="#D2A044"/>'
+         '<path d="M42 98 L112 150 L84 150 L28 112 Z" fill="#1F8A5F"/>'
+         '</svg>')
+
+HEAD = ('<div class="rh"><div class="mark">Tea' + KMARK + 'Brazil</div>'
         '<div class="tag">Política comercial · Representantes</div></div>')
 
 

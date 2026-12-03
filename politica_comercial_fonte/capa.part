@@ -14,14 +14,25 @@
     --panel:#F4F2EC;
     --rule:#DFE3E1;
   }
+
+  /* ---------- fontes da identidade ---------- */
+  @font-face{ font-family:'Bebas Neue'; src:url('fontes/BebasNeue-400.ttf') format('truetype'); font-weight:400; font-style:normal; }
+  @font-face{ font-family:'Mont'; src:url('fontes/Montserrat-300.ttf') format('truetype'); font-weight:300; font-style:normal; }
+  @font-face{ font-family:'Mont'; src:url('fontes/Montserrat-400.ttf') format('truetype'); font-weight:400; font-style:normal; }
+  @font-face{ font-family:'Mont'; src:url('fontes/Montserrat-500.ttf') format('truetype'); font-weight:500; font-style:normal; }
+  @font-face{ font-family:'Mont'; src:url('fontes/Montserrat-600.ttf') format('truetype'); font-weight:600; font-style:normal; }
+  @font-face{ font-family:'Mont'; src:url('fontes/Montserrat-700.ttf') format('truetype'); font-weight:700; font-style:normal; }
+  @font-face{ font-family:'Mont'; src:url('fontes/Montserrat-800.ttf') format('truetype'); font-weight:800; font-style:normal; }
+  @font-face{ font-family:'Mont'; src:url('fontes/Montserrat-400-italic.ttf') format('truetype'); font-weight:400; font-style:italic; }
+
   @page{ size:A4; margin:0; }
   *{ box-sizing:border-box; }
   html,body{ margin:0; padding:0; }
   body{
-    font-family:"Inter","Liberation Sans",sans-serif;
+    font-family:'Mont','Montserrat',sans-serif;
     color:var(--body);
-    font-size:9.7pt;
-    line-height:1.52;
+    font-size:9pt;
+    line-height:1.58;
     -webkit-font-smoothing:antialiased;
   }
   .page{
@@ -36,12 +47,10 @@
 
   /* ---------- display type ---------- */
   .disp{
-    font-family:"Inter Display","Inter",sans-serif;
-    font-weight:800;
+    font-family:'Bebas Neue',sans-serif;
+    font-weight:400;
     text-transform:uppercase;
-    letter-spacing:-0.012em;
-    transform:scaleX(.88);
-    transform-origin:left center;
+    letter-spacing:.012em;
     color:var(--ink);
   }
 
@@ -54,17 +63,21 @@
   .cover .bg img{ width:100%; height:100%; object-fit:cover; display:block; }
   .cover .inner{ position:relative; padding:22mm 18mm; height:100%; display:flex; flex-direction:column; }
   .logo{
-    font-family:"Inter Display","Inter",sans-serif;
-    font-weight:800; color:#fff; letter-spacing:-0.035em;
+    font-family:'Mont','Montserrat',sans-serif;
+    font-weight:800; color:#fff; letter-spacing:-0.03em;
+    display:inline-flex; align-items:baseline; white-space:nowrap;
   }
-  .logo .k{ color:var(--gold); }
-  .cover .logo{ font-size:46pt; line-height:1; }
+  .kmark{
+    height:.80em; width:.63em; flex:0 0 auto;
+    margin:0 .02em 0 .03em; align-self:baseline; position:relative; top:.02em;
+  }
+  .cover .logo{ font-size:40pt; line-height:1; }
   .eyebrow{
     font-size:7.6pt; letter-spacing:.26em; font-weight:600;
     color:var(--gold); text-transform:uppercase; margin-top:20mm;
   }
   .cover h1{
-    margin:3mm 0 0; font-size:40pt; line-height:.98; color:#fff;
+    margin:4mm 0 0; font-size:46pt; line-height:.92; color:#fff;
   }
   .cover h1 em{ font-style:normal; color:var(--gold); }
   .cover .bar{ width:38mm; height:2.2px; background:var(--gold); margin:11mm 0 5mm; opacity:.85; }
@@ -81,8 +94,7 @@
   /* ---------- running head / foot ---------- */
   .rh{ display:flex; justify-content:space-between; align-items:flex-end;
        border-bottom:1.4px solid var(--rule); padding-bottom:2.6mm; margin-bottom:7mm; }
-  .rh .mark{ font-family:"Inter Display","Inter",sans-serif; font-weight:800; font-size:12.5pt; color:var(--ink); letter-spacing:-.035em; }
-  .rh .mark .k{ color:var(--gold); }
+  .rh .mark{ font-family:'Mont','Montserrat',sans-serif; font-weight:800; font-size:11.5pt; color:var(--ink); letter-spacing:-.03em; display:inline-flex; align-items:baseline; }
   .rh .tag{ font-size:6.6pt; letter-spacing:.17em; text-transform:uppercase; color:var(--gold); font-weight:600; }
   .rf{ position:absolute; left:16mm; right:16mm; bottom:8mm;
        display:flex; justify-content:space-between;
@@ -90,13 +102,13 @@
   .rf .pg{ color:var(--ink); font-weight:700; letter-spacing:0; font-size:8.4pt; }
 
   /* ---------- sections ---------- */
-  h2{ margin:0 0 3.6mm; display:flex; align-items:center; gap:3.5mm; }
+  h2{ margin:0 0 4.4mm; display:flex; align-items:center; gap:3.5mm; }
   h2 .n{
     flex:0 0 auto; width:6.6mm; height:6.6mm; background:var(--gold); color:#fff;
     font-size:7.4pt; font-weight:700; display:flex; align-items:center; justify-content:center;
-    font-family:"Inter",sans-serif; transform:none;
+    font-family:'Mont','Montserrat',sans-serif; transform:none;
   }
-  h2 .t{ font-size:15pt; }
+  h2 .t{ font-size:19pt; line-height:1; }
   section{ margin-bottom:6.4mm; }
   section:last-child{ margin-bottom:0; }
   p{ margin:0 0 3mm; text-align:justify; }
@@ -122,8 +134,8 @@
   .card{ flex:1; border:1px solid var(--rule); border-top:3px solid var(--green); padding:3.5mm 4mm 4mm; }
   .card.b{ border-top-color:var(--gold); }
   .card.c{ border-top-color:var(--slate); }
-  .card .big{ font-family:"Inter Display","Inter",sans-serif; font-weight:800; font-size:26pt;
-              line-height:1; color:var(--ink); letter-spacing:-.03em; }
+  .card .big{ font-family:'Bebas Neue',sans-serif; font-weight:400; font-size:30pt;
+              line-height:.9; color:var(--ink); letter-spacing:.01em; }
   .card .big sup{ font-size:11pt; top:-.7em; }
   .card .cap{ font-size:6.6pt; letter-spacing:.16em; text-transform:uppercase; color:#9AA5A3; margin:2.5mm 0 1.5mm; font-weight:600; }
   .card .d{ font-size:8.6pt; line-height:1.4; color:var(--body); }
@@ -150,7 +162,7 @@
 <div class="page cover">
   <div class="bg"><img src="contour.svg" alt=""></div>
   <div class="inner">
-    <div class="logo">Teak<span class="k">B</span>razil</div>
+    <div class="logo">Tea<svg class="kmark" viewBox="0 0 112 150" aria-hidden="true"><rect x="0" y="0" width="20" height="150" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="miter"><path d="M28 116 L92 30 L112 30 L48 116 Z"/><path d="M42 98 L112 150 L84 150 L28 112 Z"/></g></svg>Brazil</div>
     <div class="eyebrow">Documento confidencial</div>
     <h1 class="disp">Política comercial<br>de <em>representantes</em></h1>
     <div class="bar"></div>
