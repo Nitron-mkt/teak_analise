@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Política Comercial de Representantes · Teak Brazil 2026</title>
+<style>
+  :root{
+    --green:#176B57;
+    --green-dark:#105443;
+    --gold:#D2A044;
+    --slate:#2F3A3D;
+    --ink:#1E2B2E;
+    --body:#3C4A4D;
+    --panel:#F4F2EC;
+    --rule:#DFE3E1;
+  }
+  @page{ size:A4; margin:0; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    font-family:"Inter","Liberation Sans",sans-serif;
+    color:var(--body);
+    font-size:9.7pt;
+    line-height:1.52;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    width:210mm; height:297mm;
+    padding:15mm 16mm 13mm;
+    position:relative;
+    page-break-after:always;
+    overflow:hidden;
+    background:#fff;
+  }
+  .page:last-child{ page-break-after:auto; }
+
+  /* ---------- display type ---------- */
+  .disp{
+    font-family:"Inter Display","Inter",sans-serif;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:-0.012em;
+    transform:scaleX(.88);
+    transform-origin:left center;
+    color:var(--ink);
+  }
+
+  /* ---------- cover ---------- */
+  .cover{
+    background:var(--green);
+    padding:0;
+  }
+  .cover .bg{ position:absolute; inset:0; }
+  .cover .bg img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .cover .inner{ position:relative; padding:22mm 18mm; height:100%; display:flex; flex-direction:column; }
+  .logo{
+    font-family:"Inter Display","Inter",sans-serif;
+    font-weight:800; color:#fff; letter-spacing:-0.035em;
+  }
+  .logo .k{ color:var(--gold); }
+  .cover .logo{ font-size:46pt; line-height:1; }
+  .eyebrow{
+    font-size:7.6pt; letter-spacing:.26em; font-weight:600;
+    color:var(--gold); text-transform:uppercase; margin-top:20mm;
+  }
+  .cover h1{
+    margin:3mm 0 0; font-size:40pt; line-height:.98; color:#fff;
+  }
+  .cover h1 em{ font-style:normal; color:var(--gold); }
+  .cover .bar{ width:38mm; height:2.2px; background:var(--gold); margin:11mm 0 5mm; opacity:.85; }
+  .cover .lede{ color:#DCEDE7; font-style:italic; font-size:11pt; line-height:1.5; max-width:105mm; }
+  .meta{ display:flex; gap:14mm; margin-top:12mm; }
+  .meta div span{ display:block; font-size:6.8pt; letter-spacing:.2em; color:#8FC4B4; text-transform:uppercase; margin-bottom:2mm; }
+  .meta div strong{ font-size:8.4pt; color:#fff; letter-spacing:.08em; text-transform:uppercase; }
+  .cover .year{
+    position:absolute; right:18mm; bottom:16mm;
+    font-family:"Inter Display","Inter",sans-serif; font-weight:800;
+    font-size:30pt; color:var(--gold); opacity:.9; letter-spacing:-.02em;
+  }
+
+  /* ---------- running head / foot ---------- */
+  .rh{ display:flex; justify-content:space-between; align-items:flex-end;
+       border-bottom:1.4px solid var(--rule); padding-bottom:2.6mm; margin-bottom:7mm; }
+  .rh .mark{ font-family:"Inter Display","Inter",sans-serif; font-weight:800; font-size:12.5pt; color:var(--ink); letter-spacing:-.035em; }
+  .rh .mark .k{ color:var(--gold); }
+  .rh .tag{ font-size:6.6pt; letter-spacing:.17em; text-transform:uppercase; color:var(--gold); font-weight:600; }
+  .rf{ position:absolute; left:16mm; right:16mm; bottom:8mm;
+       display:flex; justify-content:space-between;
+       font-size:6.6pt; letter-spacing:.15em; text-transform:uppercase; color:#B9C2C0; }
+  .rf .pg{ color:var(--ink); font-weight:700; letter-spacing:0; font-size:8.4pt; }
+
+  /* ---------- sections ---------- */
+  h2{ margin:0 0 3.6mm; display:flex; align-items:center; gap:3.5mm; }
+  h2 .n{
+    flex:0 0 auto; width:6.6mm; height:6.6mm; background:var(--gold); color:#fff;
+    font-size:7.4pt; font-weight:700; display:flex; align-items:center; justify-content:center;
+    font-family:"Inter",sans-serif; transform:none;
+  }
+  h2 .t{ font-size:15pt; }
+  section{ margin-bottom:6.4mm; }
+  section:last-child{ margin-bottom:0; }
+  p{ margin:0 0 3mm; text-align:justify; }
+  p:last-child{ margin-bottom:0; }
+  strong{ color:var(--ink); font-weight:700; }
+
+  ul{ margin:0 0 3mm; padding:0; list-style:none; }
+  li{ position:relative; padding-left:5mm; margin-bottom:1.1mm; }
+  li::before{ content:""; position:absolute; left:0; top:.62em; width:4px; height:4px;
+              background:var(--green); transform:rotate(45deg); }
+
+  /* ---------- callouts ---------- */
+  .note{ background:var(--panel); border-left:3px solid var(--gold); padding:3.2mm 4.2mm; margin:0 0 3mm; }
+  .note .lbl{ font-size:6.8pt; letter-spacing:.18em; text-transform:uppercase; font-weight:700; color:var(--green); margin-bottom:1.8mm; }
+  .dark{ background:var(--slate); color:#D8DEDC; padding:4.6mm 5.2mm; }
+  .dark .lbl{ font-size:6.8pt; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--gold);
+              border-bottom:1px solid rgba(255,255,255,.18); padding-bottom:2.5mm; margin-bottom:3.5mm; }
+  .dark p{ color:#D8DEDC; }
+  .dark strong{ color:#fff; }
+
+  /* ---------- stat cards ---------- */
+  .cards{ display:flex; gap:3.5mm; margin-bottom:4.5mm; }
+  .card{ flex:1; border:1px solid var(--rule); border-top:3px solid var(--green); padding:3.5mm 4mm 4mm; }
+  .card.b{ border-top-color:var(--gold); }
+  .card.c{ border-top-color:var(--slate); }
+  .card .big{ font-family:"Inter Display","Inter",sans-serif; font-weight:800; font-size:26pt;
+              line-height:1; color:var(--ink); letter-spacing:-.03em; }
+  .card .big sup{ font-size:11pt; top:-.7em; }
+  .card .cap{ font-size:6.6pt; letter-spacing:.16em; text-transform:uppercase; color:#9AA5A3; margin:2.5mm 0 1.5mm; font-weight:600; }
+  .card .d{ font-size:8.6pt; line-height:1.4; color:var(--body); }
+  .card .d b{ color:var(--ink); }
+
+  /* ---------- tables ---------- */
+  table{ width:100%; border-collapse:collapse; margin-bottom:3.5mm; }
+  thead th{ background:var(--green); color:#fff; font-size:6.6pt; letter-spacing:.13em;
+            text-transform:uppercase; font-weight:600; padding:2.2mm 3.6mm; text-align:left; }
+  thead th.r{ text-align:right; }
+  tbody td{ padding:2.3mm 3.6mm; border-bottom:1px solid var(--rule); font-size:9.5pt; color:var(--ink); }
+  tbody tr:nth-child(even) td{ background:#FAF9F6; }
+  tbody td.r{ text-align:right; }
+  tbody td.num{ font-variant-numeric:tabular-nums; }
+  .pill{ display:inline-block; background:#FBF1DC; color:#8A6420; font-weight:700;
+         font-size:8.6pt; padding:.8mm 2.6mm; border-radius:2px; }
+  .pill.g{ background:#E6F0EC; color:var(--green-dark); }
+  .pill.s{ background:#EDEFEF; color:var(--slate); font-weight:600; font-size:7.8pt; }
+</style>
+</head>
+<body>
+
+<!-- ========== CAPA ========== -->
+<div class="page cover">
+  <div class="bg"><img src="contour.svg" alt=""></div>
+  <div class="inner">
+    <div class="logo">Teak<span class="k">B</span>razil</div>
+    <div class="eyebrow">Documento confidencial</div>
+    <h1 class="disp">Política comercial<br>de <em>representantes</em></h1>
+    <div class="bar"></div>
+    <div class="lede">Tabela fechada, comissão única<br>e regras de atendimento ao cliente.</div>
+    <div class="meta">
+      <div><span>Empresa</span><strong>Teak Brazil</strong></div>
+      <div><span>Vigência</span><strong>2026</strong></div>
+      <div><span>Aplicação</span><strong>Representantes comerciais</strong></div>
+    </div>
+  </div>
+  <div class="year">2026</div>
+</div>
+
+
+
