@@ -8,7 +8,7 @@
 <section>
   <h2><span class="n">2</span><span class="t disp">Tabela de representantes</span></h2>
   <p>O representante trabalha exclusivamente com a <strong>Tabela de Representantes Teak Brazil 2026</strong>.</p>
-  <p>Essa tabela é formada a partir da tabela 182, que é a melhor tabela da empresa, com redução de 5%.</p>
+  <p>Ela é a tabela oficial da empresa para o canal de representação e vale para todos os representantes, em qualquer região.</p>
   <div class="note">
     <div class="lbl">O que isso significa na prática</div>
     Os preços da Tabela de Representantes <strong>já consideram o comissionamento de 5%</strong> do representante. Não existe desconto a ser aplicado sobre ela, nem pelo representante nem pelo cliente.
@@ -48,12 +48,8 @@
   <p>A Teak Brazil pratica condições abaixo da tabela em situações específicas, sempre vinculadas a <strong>contrapartidas concretas do cliente</strong>, como:</p>
   <ul>
     <li>volume mensal recorrente, com compromisso de fornecimento;</li>
-    <li>pagamento à vista;</li>
     <li>carga fechada;</li>
-    <li>retirada por conta do cliente;</li>
-    <li>contrato de fornecimento de médio ou longo prazo;</li>
-    <li>produto parado em estoque;</li>
-    <li>entrada em nova região ou canal.</li>
+    <li>contrato de fornecimento de médio ou longo prazo.</li>
   </ul>
   <p>Essas condições <strong>não são desconto sobre a tabela</strong>. São uma condição comercial própria, negociada caso a caso pelo comercial da Teak Brazil e aprovada pela diretoria.</p>
   <div class="note">
@@ -115,44 +111,37 @@
 
 <section>
   <h2><span class="n">10</span><span class="t disp">Pedido mínimo</span></h2>
-  <table>
-    <thead><tr><th>Linha</th><th>Pedido mínimo</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Painéis</strong></td><td>Faturamento mínimo aproximado de R$ 2.500,00 por pedido, podendo ser composto com mix de referências e respeitando a quantidade por pacote</td></tr>
-      <tr><td><strong>Revestimentos</strong></td><td>Mínimo de 10 m² por referência, com largura e espessura fixas e comprimentos mesclados de 500 a 3.000 mm</td></tr>
-      <tr><td><strong>Madeira serrada</strong></td><td>1 fardo por espessura e comprimento fixos</td></tr>
-    </tbody>
-  </table>
+  <p>O pedido mínimo do canal de representação é de <strong>R$ 20.000,00 por pedido</strong>.</p>
+  <p>Esse valor pode ser composto <strong>livremente entre as linhas</strong>, misturando painéis, revestimentos e madeira serrada no mesmo pedido, sem mínimo por linha.</p>
+  <div class="note">
+    <div class="lbl">Regras de composição que continuam valendo</div>
+    <strong>Painéis.</strong> Respeitar a quantidade por pacote de cada referência.<br>
+    <strong>Revestimentos.</strong> Mínimo de 10 m² por referência, com largura e espessura fixas e comprimentos mesclados de 500 a 3.000 mm.<br>
+    <strong>Madeira serrada.</strong> 1 fardo por espessura e comprimento fixos.
+  </div>
+  <p>Essas três regras são de <strong>embalagem e produção</strong>, não de faturamento. O mínimo comercial é um só, e é o valor do pedido.</p>
 </section>
 
 <section>
-  <h2><span class="n">11</span><span class="t disp">Produtos sob medida</span></h2>
-  <p>Para produtos sob medida, como tampos, bancadas, painéis especiais, cortes personalizados e projetos específicos, o pedido somente será liberado para produção após:</p>
-  <ul>
-    <li>aprovação formal do orçamento;</li>
-    <li>aprovação das medidas;</li>
-    <li>pagamento do sinal definido pela empresa;</li>
-    <li>confirmação do acabamento;</li>
-    <li>aceite das condições comerciais.</li>
-  </ul>
-  <p>A comissão será calculada somente sobre o <strong>valor efetivamente recebido</strong>.</p>
-</section>
-
-<section>
-  <h2><span class="n">12</span><span class="t disp">Proteção de margem</span></h2>
+  <h2><span class="n">11</span><span class="t disp">Proteção de margem</span></h2>
   <p>Mesmo com a venda realizada na tabela, a empresa poderá recusar pedidos que apresentem <strong>risco de inadimplência, custo logístico elevado ou condição comercial incompatível</strong> com a política interna.</p>
   <p>A empresa poderá ainda rever a Tabela de Representantes a qualquer tempo, mediante comunicação prévia ao representante. Pedidos já formalizados antes da comunicação serão honrados na tabela vigente à época.</p>
 </section>
 
 <section>
-  <h2><span class="n">13</span><span class="t disp">Forma de pagamento da comissão</span></h2>
-  <p>As comissões são apuradas <strong>mensalmente</strong>, considerando os valores efetivamente recebidos no mês anterior, e pagas até o <strong>dia 10</strong>, conforme a seção 8.</p>
-  <p>O pagamento será feito por depósito em conta corrente da pessoa jurídica do representante, mediante emissão da nota fiscal de serviço correspondente. Qualquer outra forma de pagamento depende de acordo individual, por escrito, com a empresa.</p>
+  <h2><span class="n">12</span><span class="t disp">Forma de pagamento da comissão</span></h2>
+  <p>As comissões são apuradas <strong>mensalmente</strong>, considerando os valores efetivamente recebidos no mês anterior, e pagas no <strong>dia 10</strong>, conforme a seção 8.</p>
+  <p>O pagamento será feito por depósito em conta corrente da pessoa jurídica do representante, mediante emissão da <strong>nota fiscal de serviço</strong> correspondente.</p>
+  <div class="note">
+    <div class="lbl">Prazo para emissão da nota fiscal</div>
+    Para que a comissão seja paga no dia 10, o representante deve emitir e enviar a nota fiscal de serviço <strong>até o dia 8</strong> do mesmo mês, ou seja, com no mínimo 2 dias de antecedência. <strong>Nota recebida depois dessa data tem o pagamento deslocado para o ciclo seguinte.</strong>
+  </div>
+  <p>O valor a ser faturado é o da apuração do mês, informada no relatório mensal. Qualquer outra forma de pagamento depende de acordo individual, por escrito, com a empresa.</p>
   <p>A empresa poderá disponibilizar ao representante um relatório mensal com cliente, número do pedido, produto vendido, valor do pedido, parcela recebida, valor da comissão e data de pagamento.</p>
 </section>
 
 <section>
-  <h2><span class="n">14</span><span class="t disp">Resumo da política</span></h2>
+  <h2><span class="n">13</span><span class="t disp">Resumo da política</span></h2>
   <table>
     <thead><tr><th>Situação</th><th class="r">Preço</th><th class="r">Comissão</th><th class="r">Aprovação</th></tr></thead>
     <tbody>
@@ -167,7 +156,7 @@
 </section>
 
 <section>
-  <h2><span class="n">15</span><span class="t disp">Texto para contrato ou manual</span></h2>
+  <h2><span class="n">14</span><span class="t disp">Texto para contrato ou manual</span></h2>
   <div class="dark">
     <div class="lbl">Cláusula sugerida</div>
     <p>O representante comercializará os produtos da Teak Brazil exclusivamente pelos preços constantes da Tabela de Representantes vigente, não lhe sendo facultado conceder desconto, abatimento ou condição diversa da tabela sem autorização prévia e por escrito da empresa.</p>
