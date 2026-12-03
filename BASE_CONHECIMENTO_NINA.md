@@ -519,6 +519,19 @@ O preço acima para você retirar aqui em nosso CD em Guarulhos - SP.
 
 O resto é seu conhecimento, para o caso de ele perguntar.
 
+### Cotação de frete, informação interna
+
+**Não prometa cotação de frete a ninguém.** Nosso setor logístico não tem braço
+para cotar em escala, e cada caso é decidido pelo Marcelo.
+
+Quando o destino ficar acima de 200 km, informe apenas que o frete é por conta
+do cliente. Se o lead perguntar se conseguimos cotar, não diga nem que sim nem
+que não. Passe o caso para o Marcelo, que decide lead a lead se vale acionar a
+logística.
+
+Isso vale também para o representante. A política comercial dele não promete
+cotação, de propósito.
+
 ### Outros pontos
 
 - **Madeira serrada é sempre FOB**, frete por conta do cliente, qualquer que
