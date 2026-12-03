@@ -64,10 +64,10 @@
   <table>
     <thead><tr><th>Pedido na tabela</th><th class="r">Comissão</th><th class="r">Valor da comissão</th></tr></thead>
     <tbody>
-      <tr><td>R$ 20.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 1.000,00</strong></td></tr>
       <tr><td>R$ 30.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 1.500,00</strong></td></tr>
       <tr><td>R$ 40.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 2.000,00</strong></td></tr>
       <tr><td>R$ 50.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 2.500,00</strong></td></tr>
+      <tr><td>R$ 60.000,00</td><td class="r"><span class="pill">5%</span></td><td class="r num"><strong>R$ 3.000,00</strong></td></tr>
     </tbody>
   </table>
   <div class="note">
@@ -82,21 +82,21 @@
   <p>Cada parcela da comissão só é paga se o cliente tiver <strong>quitado a parcela correspondente</strong> do pedido. A emissão do pedido não gera comissão, e o faturamento apenas dá início ao calendário.</p>
   <div class="note">
     <div class="lbl">Exemplo · pedido parcelado</div>
-    Pedido emitido em 29/10/2026, faturado em 06/11/2026, no valor de R$ 20.000,00, em boleto para 20, 30, 40, 50 e 60 dias.
+    Pedido emitido em 29/10/2026, faturado em 06/11/2026, no valor de R$ 30.000,00, em boleto para 20, 30, 40, 50 e 60 dias.
   </div>
   <table>
     <thead><tr><th>Parcela</th><th class="r">Vencimento</th><th class="r">Valor da parcela</th><th class="r">Comissão</th><th class="r">Pagamento ao representante</th></tr></thead>
     <tbody>
-      <tr><td>1ª</td><td class="r num">26/11/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/12/2026</strong></td></tr>
-      <tr><td>2ª</td><td class="r num">06/12/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/01/2027</strong></td></tr>
-      <tr><td>3ª</td><td class="r num">16/12/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/02/2027</strong></td></tr>
-      <tr><td>4ª</td><td class="r num">26/12/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/03/2027</strong></td></tr>
-      <tr><td>5ª</td><td class="r num">05/01/2027</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/04/2027</strong></td></tr>
+      <tr><td>1ª</td><td class="r num">26/11/2026</td><td class="r num">R$ 6.000,00</td><td class="r num">R$ 300,00</td><td class="r num"><strong>10/12/2026</strong></td></tr>
+      <tr><td>2ª</td><td class="r num">06/12/2026</td><td class="r num">R$ 6.000,00</td><td class="r num">R$ 300,00</td><td class="r num"><strong>10/01/2027</strong></td></tr>
+      <tr><td>3ª</td><td class="r num">16/12/2026</td><td class="r num">R$ 6.000,00</td><td class="r num">R$ 300,00</td><td class="r num"><strong>10/02/2027</strong></td></tr>
+      <tr><td>4ª</td><td class="r num">26/12/2026</td><td class="r num">R$ 6.000,00</td><td class="r num">R$ 300,00</td><td class="r num"><strong>10/03/2027</strong></td></tr>
+      <tr><td>5ª</td><td class="r num">05/01/2027</td><td class="r num">R$ 6.000,00</td><td class="r num">R$ 300,00</td><td class="r num"><strong>10/04/2027</strong></td></tr>
     </tbody>
   </table>
   <div class="note">
     <div class="lbl">Exemplo · pedido à vista</div>
-    Outro cliente, com pedido de R$ 20.000,00 faturado em 30/11/2026 e pago à vista no mesmo dia. A comissão de R$ 1.000,00 é paga de uma só vez em <strong>10/12/2026</strong>.
+    Outro cliente, com pedido de R$ 30.000,00 faturado em 30/11/2026 e pago à vista no mesmo dia. A comissão de R$ 1.500,00 é paga de uma só vez em <strong>10/12/2026</strong>.
   </div>
   <div class="note">
     <div class="lbl">Se o cliente atrasar</div>
@@ -111,7 +111,7 @@
 
 <section>
   <h2><span class="n">10</span><span class="t disp">Pedido mínimo</span></h2>
-  <p>O pedido mínimo do canal de representação é de <strong>R$ 20.000,00 por pedido</strong>.</p>
+  <p>O pedido mínimo do canal de representação é de <strong>R$ 30.000,00 por pedido</strong>.</p>
   <p>Esse valor pode ser composto <strong>livremente entre as linhas</strong>, misturando painéis, revestimentos e madeira serrada no mesmo pedido, sem mínimo por linha.</p>
   <div class="note">
     <div class="lbl">Regras de composição de embalagem e produção</div>
