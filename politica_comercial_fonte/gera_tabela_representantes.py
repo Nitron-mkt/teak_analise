@@ -60,6 +60,37 @@ for i, (ref, un, qtd, nome, pr) in enumerate(rows):
     sh.cell(r, 1).font = Font(name='Calibri', size=10, bold=True)
     c5.font = Font(name='Calibri', size=10, bold=True)
 
+r = 6 + len(rows) + 2
+notas = [
+    ('PEDIDO MÍNIMO',
+     'R$ 20.000,00 por pedido, podendo ser composto livremente entre painéis, revestimentos e madeira serrada.'),
+    ('REGRAS DE COMPOSIÇÃO',
+     'Painéis: respeitar a quantidade por pacote de cada referência. Revestimentos: mínimo de 10 m² por referência, '
+     'com largura e espessura fixas e comprimentos mesclados de 500 a 3.000 mm. Madeira serrada: 1 fardo por '
+     'espessura e comprimento fixos.'),
+    ('OUTRAS ESPECIFICAÇÕES · LINHA PAINÉIS',
+     'Medidas, espécies, tipos de colagem e grades de classificação e qualidade diferentes dos mencionados poderão '
+     'ser fornecidos sob consulta.'),
+    ('OUTRAS ESPECIFICAÇÕES · LINHA REVESTIMENTOS',
+     'Medidas, perfis, acabamentos e grades de classificação e qualidade diferentes dos mencionados poderão ser '
+     'fornecidos sob consulta.'),
+    ('FRETE CIF',
+     'Endereço do cliente, até 200 km de Guarulhos-SP, Incoterms 2020. Frete por conta da Teak Brazil. '
+     'Descarga por conta do cliente.'),
+    ('FRETE FOB',
+     'Fábrica Teak Brazil, Guarulhos-SP, Incoterms 2020. Para destinos acima de 200 km de Guarulhos-SP, '
+     'frete por conta do cliente.'),
+]
+for titulo, texto in notas:
+    c = sh.cell(r, 1, titulo)
+    c.font = Font(name='Calibri', size=9, bold=True, color=GREEN)
+    c2 = sh.cell(r + 1, 1, texto)
+    c2.font = Font(name='Calibri', size=9, color='FF3C4A4D')
+    c2.alignment = Alignment(wrap_text=True, vertical='top')
+    sh.merge_cells(start_row=r + 1, start_column=1, end_row=r + 1, end_column=5)
+    sh.row_dimensions[r + 1].height = 30
+    r += 3
+
 for col, w in zip('ABCDE', [16, 7, 11, 58, 14]):
     sh.column_dimensions[col].width = w
 sh.freeze_panes = 'A6'
