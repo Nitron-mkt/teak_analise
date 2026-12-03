@@ -82,19 +82,29 @@
 
 <section>
   <h2><span class="n">8</span><span class="t disp">Comissão por recebimento</span></h2>
-  <p>A comissão somente será devida após o <strong>efetivo recebimento</strong> do valor pela empresa.</p>
-  <p>Quando o pedido for pago <strong>à vista</strong>, a comissão vence integralmente na data em que o valor é creditado à empresa, sem rateio. Quando for parcelado, a comissão será paga proporcionalmente ao recebimento de cada parcela.</p>
+  <p>A comissão acompanha o dinheiro, não o pedido.</p>
+  <p>Três datas <strong>não</strong> geram comissão: a emissão do pedido, o faturamento e o vencimento do boleto. A comissão nasce na data em que o cliente <strong>efetivamente paga</strong>.</p>
+  <p>A comissão de cada recebimento é paga no <strong>dia 10 do mês subsequente</strong> àquele em que o valor entrou na empresa.</p>
   <div class="note">
-    <div class="lbl">Exemplo</div>
-    Venda de R$ 10.000,00 em 2 parcelas de R$ 5.000,00, com comissão de 5%.
+    <div class="lbl">Exemplo · pagamento à vista</div>
+    Pedido emitido em 29/10/2026, faturado em 06/11/2026, no valor de R$ 20.000,00. O cliente paga em <strong>30/11/2026</strong>. A comissão de R$ 1.000,00 é paga em <strong>10/12/2026</strong>.
   </div>
+  <p>No pedido parcelado, cada parcela recebida gera a sua própria comissão, no ciclo seguinte ao mês do recebimento. Tomando o mesmo pedido em boleto para 20, 30, 40, 50 e 60 dias:</p>
   <table>
-    <thead><tr><th>Recebimento</th><th class="r">Base recebida</th><th class="r">Comissão</th></tr></thead>
+    <thead><tr><th>Parcela</th><th class="r">Vencimento</th><th class="r">Valor</th><th class="r">Comissão</th><th class="r">Pagamento ao representante</th></tr></thead>
     <tbody>
-      <tr><td>1ª parcela</td><td class="r num">R$ 5.000,00</td><td class="r num"><strong>R$ 250,00</strong></td></tr>
-      <tr><td>2ª parcela</td><td class="r num">R$ 5.000,00</td><td class="r num"><strong>R$ 250,00</strong></td></tr>
+      <tr><td>1ª</td><td class="r num">26/11/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/12/2026</strong></td></tr>
+      <tr><td>2ª</td><td class="r num">06/12/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/01/2027</strong></td></tr>
+      <tr><td>3ª</td><td class="r num">16/12/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/01/2027</strong></td></tr>
+      <tr><td>4ª</td><td class="r num">26/12/2026</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/01/2027</strong></td></tr>
+      <tr><td>5ª</td><td class="r num">05/01/2027</td><td class="r num">R$ 4.000,00</td><td class="r num">R$ 200,00</td><td class="r num"><strong>10/02/2027</strong></td></tr>
     </tbody>
   </table>
+  <p>Nesse exemplo o representante recebe <strong>R$ 200,00 em 10/12/2026</strong>, <strong>R$ 600,00 em 10/01/2027</strong> e <strong>R$ 200,00 em 10/02/2027</strong>, porque três parcelas entraram no mesmo mês.</p>
+  <div class="note">
+    <div class="lbl">Se o cliente atrasar</div>
+    A comissão daquela parcela desloca para o ciclo seguinte ao do <strong>recebimento efetivo</strong>, e não ao do vencimento. Se o cliente não pagar, não há comissão.
+  </div>
 </section>
 
 <section>
@@ -134,10 +144,10 @@
 </section>
 
 <section>
-  <h2><span class="n">13</span><span class="t disp">Prazo e forma de pagamento</span></h2>
-  <p>As comissões serão apuradas <strong>mensalmente</strong> e pagas até o <strong>dia 10 do mês subsequente</strong> ao da apuração, sempre considerando os valores efetivamente recebidos no mês anterior.</p>
+  <h2><span class="n">13</span><span class="t disp">Forma de pagamento da comissão</span></h2>
+  <p>As comissões são apuradas <strong>mensalmente</strong>, considerando os valores efetivamente recebidos no mês anterior, e pagas até o <strong>dia 10</strong>, conforme a seção 8.</p>
   <p>O pagamento será feito por depósito em conta corrente da pessoa jurídica do representante, mediante emissão da nota fiscal de serviço correspondente. Qualquer outra forma de pagamento depende de acordo individual, por escrito, com a empresa.</p>
-  <p>A empresa poderá disponibilizar ao representante um relatório mensal com cliente, número do pedido, produto vendido, valor do pedido, valor da comissão e status de recebimento.</p>
+  <p>A empresa poderá disponibilizar ao representante um relatório mensal com cliente, número do pedido, produto vendido, valor do pedido, parcela recebida, valor da comissão e data de pagamento.</p>
 </section>
 
 <section>
