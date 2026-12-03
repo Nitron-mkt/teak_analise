@@ -111,8 +111,16 @@
 
 <section>
   <h2><span class="n">10</span><span class="t disp">Pedido mínimo</span></h2>
-  <p>O pedido mínimo do canal de representação é de <strong>R$ 20.000,00 por pedido</strong>.</p>
-  <p>Esse valor pode ser composto <strong>livremente entre as linhas</strong>, misturando painéis, revestimentos e madeira serrada no mesmo pedido, sem mínimo por linha.</p>
+  <p>O pedido mínimo do canal de representação é de <strong>R$ 20.000,00 por tipo de produto</strong>.</p>
+  <table>
+    <thead><tr><th>Tipo de produto</th><th class="r">Pedido mínimo</th></tr></thead>
+    <tbody>
+      <tr><td>Painéis</td><td class="r num"><strong>R$ 20.000,00</strong></td></tr>
+      <tr><td>Revestimentos</td><td class="r num"><strong>R$ 20.000,00</strong></td></tr>
+      <tr><td>Madeira serrada</td><td class="r num"><strong>R$ 20.000,00</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Dentro de cada tipo, o valor pode ser composto <strong>livremente entre as referências</strong>. Um pedido que combine mais de um tipo de produto precisa atingir o mínimo em cada um deles, separadamente.</p>
   <div class="note">
     <div class="lbl">Regras de composição de embalagem e produção</div>
     <strong>Painéis.</strong> Respeitar a quantidade por pacote de cada referência.<br>
