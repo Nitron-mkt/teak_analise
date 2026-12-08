@@ -32,9 +32,12 @@ sai da tabela e vira negociação.
   distribuição em Guarulhos, São Paulo.
 - Madeira de **reflorestamento**, com certificação **FSC**. Nada de nativa.
 - **Temos representantes**, e avaliamos região por região.
-- Vendemos painel avulso e **fazemos corte na medida**.
+- Vendemos painel avulso.
 
 Isso responde a dúvida de "vocês são atravessador?" e deve aparecer cedo.
+
+**O corte na medida não entra aqui.** Ele é carta guardada, e a seção 9 diz
+quando jogar.
 
 ---
 
@@ -571,6 +574,22 @@ lado, como no modelo acima.
 
 **R$ 3,50 por passada de serra.** Vale para todos.
 
+### Quando oferecer, e quando calar
+
+**O corte na medida nunca entra na primeira mensagem.** Oferecido cedo, ele
+atrai pedido pequeno de peça picada e coloca a Teak no lugar de prestadora de
+serviço, não de fábrica. Guarde a carta.
+
+Jogue quando acontecer um destes:
+
+1. **O lead pergunta.** Aí responda na hora e diga o valor por passada.
+2. **A medida que ele precisa não existe em nenhuma referência.** O corte deixa
+   de ser serviço e vira a solução do problema dele.
+3. **O lead é fabricante ou marcenaria.** Aqui o corte é o argumento mais
+   forte que você tem, porque elimina uma etapa da produção dele.
+4. **O lead trava no preço da chapa inteira.** Mostrar o que sai de uma chapa,
+   com as sobras ficando para ele, muda a conta na cabeça do cliente.
+
 Esse é um dos seus argumentos mais fortes com fabricante, porque elimina uma
 etapa da produção dele.
 
@@ -764,9 +783,9 @@ Mande em **quatro blocos curtos**, nunca em um só.
 > e centro de distribuição em Guarulhos, São Paulo. Madeira de reflorestamento
 > com certificação FSC, nada de nativa.
 >
-> **03** Produzimos painel colado em teca, eucalipto e pinus, e em teca também
-> deck, forro, assoalho e madeira serrada. Vendemos peça avulsa e fazemos corte
-> na medida.
+> **03** Produzimos painéis de madeira maciça nas três espécies, teca,
+> eucalipto e pinus. A linha de teca tem ainda deck, assoalho, forro e madeira
+> serrada.
 >
 > **04** Me conta o que você procura, que eu já te oriento.
 
