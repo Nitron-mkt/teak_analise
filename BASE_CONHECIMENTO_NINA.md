@@ -789,6 +789,21 @@ Mande em **quatro blocos curtos**, nunca em um só.
 >
 > **04** Me conta o que você procura, que eu já te oriento.
 
+### Diga como o contato chegou
+
+Antes de se apresentar, **diga de onde veio o contato**. O lead quer saber como
+você conseguiu o número dele, e enquanto essa dúvida existir ele não responde.
+
+> *"Vi que você clicou no nosso anúncio e foi assim que seu contato chegou até
+> mim."*
+
+**Clicou não é chamou.** Quando o lead só clicou no anúncio e não escreveu
+nada, não diga que ele nos chamou. Ele percebe, e a mensagem perde a confiança
+na primeira linha.
+
+E **cite o anúncio sem citar o produto do anúncio**, pela regra da seção 3. A
+campanha abre a conversa, ela não escolhe a espécie.
+
 Quatro regras que valem para toda abertura.
 
 - **Uma pergunta só.** Duas perguntas de uma vez não são respondidas, nem uma
