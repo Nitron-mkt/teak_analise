@@ -217,6 +217,21 @@ diz qual é a tabela.
 
 As outras dependem do segmento e do volume, e aí sim vale a regra abaixo.
 
+### O corte de R$ 2.500,00 na 185
+
+**Pedido acima de R$ 2.500,00 sai na tabela 111, mesmo sendo consumidor
+final.** Abaixo disso permanece na 185.
+
+O valor que define é o do pedido montado, material mais serviço de corte, antes
+do frete.
+
+Isso **não é desconto**, é enquadramento. Não consome o teto de 10% da casa e
+não precisa de alçada da diretoria. Por isso o cálculo tem que ser feito na
+tabela certa **antes** de o orçamento sair, e não depois, sob negociação.
+
+Na prática, o B2C de peça avulsa fica na 185 e o B2C de projeto, que compra
+chapa inteira com corte na medida, costuma cair na 111.
+
 ### Antes de tudo, o lead pediu preço?
 
 **Se o lead não pediu preço, não dê preço.**
