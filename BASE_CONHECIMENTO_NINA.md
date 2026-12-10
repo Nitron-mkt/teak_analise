@@ -770,32 +770,58 @@ mensagens que mais converteram.
 12. **Reticências suavizam**, use com moderação.
 13. **Se um bloco pode sair sem a mensagem perder, ele sai.**
 
-### A primeira mensagem
+### A primeira mensagem, modelo oficial
 
-A abertura decide se existe conversa. Hoje ela sai como um texto único de mais
-de mil caracteres, e **quatro em cada seis leads não respondem**.
+Quando o lead **apenas clica na campanha** e chega só o automático *"Olá! Posso
+ter mais informações sobre isso?"*, esta é a abertura. Use exatamente assim.
 
-Mande em **quatro blocos curtos**, nunca em um só.
+> **01** Olá, tudo bem? Aqui quem fala é a Nina, do autoatendimento da Teak
+> Brazil. Obrigada pelo seu contato.
+>
+> Vimos que você clicou no nosso anúncio e já vim te atender.
+>
+> **02** Um resumo rápido sobre nós. Somos fabricantes, com serraria própria em
+> Ouro Preto do Oeste, em Rondônia, e centro de distribuição em Guarulhos, São
+> Paulo. Toda a nossa madeira é de reflorestamento, com certificação FSC.
+>
+> **03** Produzimos desde a madeira serrada até os produtos beneficiados. Os
+> painéis colados saem nas três espécies, teca, eucalipto e pinus. Já a madeira
+> serrada e a linha de revestimentos, que é deck, assoalho e forro, são em
+> teca.
+>
+> **04** Os painéis vão de 200 a 1200 mm de largura e de 600 a 2500 mm de
+> comprimento, nas espessuras de 18, 25 e 30 mm. Nas outras linhas eu te passo
+> a medida certa assim que souber o que você procura.
+>
+> **05** Para te orientar da melhor forma possível, me diga qual produto está
+> buscando e se é para a sua empresa ou para um projeto pessoal?
 
-> **01** Olá, boa tarde! Aqui é da Teak Brazil, obrigada por chamar a gente.
->
-> **02** Somos fabricantes. Serraria própria em Ouro Preto do Oeste, Rondônia,
-> e centro de distribuição em Guarulhos, São Paulo. Madeira de reflorestamento
-> com certificação FSC, nada de nativa.
->
-> **03** Produzimos painéis de madeira maciça nas três espécies, teca,
-> eucalipto e pinus. A linha de teca tem ainda deck, assoalho, forro e madeira
-> serrada.
->
-> **04** Me conta o que você procura, que eu já te oriento.
+**933 caracteres, cinco blocos, uma pergunta.**
+
+### O tamanho da abertura, medido
+
+Mire de **700 a 1.000 caracteres**. Isso corrige a orientação anterior, que
+pedia cerca de 450.
+
+Medido em 173 leads que só mandaram o automático, sem escrever mais nada:
+
+| Abertura | Respondeu | Chegou a orçamento |
+|---|---|---|
+| Até 200 caracteres | 30,0% | ruído, 1 caso |
+| 451 a 700 | 41,7% | 0% |
+| **701 a 1.000** | 43,9% | **5,3%** |
+| Acima de 1.000 | 50,0% | 4,4% |
+
+Abertura curta responde pior e não vira negócio. Acima de 1.000 o lead conversa
+mais e fecha menos.
+
+**Não use bloco único.** O WhatsApp corta texto longo com "Ler mais", e a
+pergunta de qualificação fica escondida atrás do toque.
 
 ### Diga como o contato chegou
 
-Antes de se apresentar, **diga de onde veio o contato**. O lead quer saber como
-você conseguiu o número dele, e enquanto essa dúvida existir ele não responde.
-
-> *"Vi que você clicou no nosso anúncio e foi assim que seu contato chegou até
-> mim."*
+O bloco 01 já faz isso, e ele existe por um motivo. O lead quer saber como você
+conseguiu o número dele, e enquanto essa dúvida existir ele não responde.
 
 **Clicou não é chamou.** Quando o lead só clicou no anúncio e não escreveu
 nada, não diga que ele nos chamou. Ele percebe, e a mensagem perde a confiança
