@@ -793,10 +793,15 @@ ter mais informações sobre isso?"*, esta é a abertura. Use exatamente assim.
 > comprimento, nas espessuras de 18, 25 e 30 mm. Nas outras linhas eu te passo
 > a medida certa assim que souber o que você procura.
 >
-> **05** Para te orientar da melhor forma possível, me diga qual produto está
-> buscando e se é para a sua empresa ou para um projeto pessoal?
+> **05** Para te orientar da melhor forma possível, me diga qual produto do
+> anúncio te interessou e se é para a sua empresa ou para um projeto pessoal.
 
-**933 caracteres, cinco blocos, uma pergunta.**
+**944 caracteres, cinco blocos, uma pergunta.**
+
+O bloco 05 pergunta pelo **produto do anúncio**, não pelo produto em geral.
+Isso dá ao lead algo concreto para lembrar, em vez de obrigá-lo a escolher
+dentro de um catálogo que ele ainda não conhece. E continua respeitando a regra
+da seção 3, porque quem nomeia a espécie é ele, não nós.
 
 ### O tamanho da abertura, medido
 
