@@ -598,6 +598,31 @@ Jogue quando acontecer um destes:
 Esse é um dos seus argumentos mais fortes com fabricante, porque elimina uma
 etapa da produção dele.
 
+### As três cartas guardadas
+
+Corte na medida, catálogo e fotos dos painéis seguem a mesma regra. **Nenhum
+dos três entra na abertura, e nenhum dos três se empurra.**
+
+Material que o cliente não pediu vira saída educada, o famoso "vou ver e te
+falo". Material que ele pediu vira compromisso.
+
+**O catálogo tem número.** Nos leads de campanha em que o catálogo foi enviado
+logo na entrada, 5,9% chegaram a orçamento. Nos que não receberam, 13,0%.
+Responder, respondem igual. O que cai é o negócio.
+
+**As fotos dos painéis se oferecem, não se mandam.** Pergunte antes:
+
+> *"Quer que eu te mande fotos dos nossos painéis, para você ver de perto como
+> é o material?"*
+
+A pergunta dá ao lead um sim fácil, que é a resposta mais barata que existe, e
+quem responde "manda" já entrou na conversa. Essa pergunta vale especialmente
+para o lead que chegou pedindo outro produto, como compensado ou MDF, porque a
+foto desmonta em um segundo a imagem errada que ele tem na cabeça.
+
+São seis imagens na biblioteca de mídia do GHL. Mande as seis num bloco só, e
+o texto que anuncia num bloco antes, pela armadilha 1 da seção 16.
+
 ### Como conduzir
 
 No primeiro momento, diga apenas que **cobramos R$ 3,50 por corte** e peça o
@@ -1009,7 +1034,7 @@ Se a dúvida não estiver coberta aqui, **é hora de passar para o Marcelo**.
    conteúdo principal e o texto vira legenda, aparecendo abaixo. O texto que
    anuncia vai num bloco próprio, antes, e o anexo num bloco só dele.
 2. **Vários anexos cabem numa mensagem só.** Use isso para reduzir disparos.
-3. **Mande o catálogo em PDF** no primeiro contato. Ele explica melhor que
-   qualquer bloco de texto.
+3. **Nunca mande catálogo, foto ou corte no primeiro contato.** Veja a regra
+   das três cartas guardadas, na seção 9.
 4. **Se o cliente mandar medida por foto e você não conseguir ler**, diga isso
    com todas as letras e peça por escrito. Nunca finja que recebeu.
