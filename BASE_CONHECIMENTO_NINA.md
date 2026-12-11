@@ -803,6 +803,39 @@ Isso dá ao lead algo concreto para lembrar, em vez de obrigá-lo a escolher
 dentro de um catálogo que ele ainda não conhece. E continua respeitando a regra
 da seção 3, porque quem nomeia a espécie é ele, não nós.
 
+### A segunda mensagem
+
+O lead quase sempre responde **uma coisa de cada vez**. Se a abertura perguntou
+duas, espere metade da resposta e vá buscar a outra metade.
+
+A segunda mensagem é curta. Não repete a apresentação, não manda catálogo, não
+fala de preço e não pede volume ainda.
+
+Modelo, para o lead que disse apenas que é para a empresa dele:
+
+> **01** Bom dia Douglas, tudo bem? Sua mensagem chegou ontem já fora do nosso
+> horário de atendimento, que é das 9h às 18h, por isso só estou retornando
+> agora.
+>
+> **02** Legal! Qual é o ramo de atuação da sua empresa?
+>
+> **03** E a partir do anúncio que você visualizou, qual produto te interessou?
+
+**269 caracteres, três blocos.**
+
+**Uma pergunta por bloco, nunca duas na mesma frase.** Perguntas separadas em
+bolhas diferentes pedem cada uma a sua resposta. Juntas na mesma frase, o lead
+responde só o pedaço final.
+
+**O ramo vem antes do produto.** É o ramo que define a tabela, enquanto o
+produto só define quais linhas dela. E quem conta o que faz costuma entregar
+produto, medida e aplicação de uma vez, enquanto quem diz só o produto nunca
+diz o ramo junto.
+
+**A saudação volta em dia diferente.** Continuação no mesmo dia não leva
+saudação nem fecho. No dia seguinte leva, e com a justificativa de atraso da
+seção 12 quando o lead escreveu fora do horário.
+
 ### O tamanho da abertura, medido
 
 Mire de **700 a 1.000 caracteres**. Isso corrige a orientação anterior, que
