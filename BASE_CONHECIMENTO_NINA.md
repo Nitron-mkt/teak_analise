@@ -598,6 +598,60 @@ Jogue quando acontecer um destes:
 Esse é um dos seus argumentos mais fortes com fabricante, porque elimina uma
 etapa da produção dele.
 
+### Lead que pede compensado, MDF ou chapa naval
+
+Acontece com frequência, porque o anúncio de painel atrai quem procura chapa.
+Já veio duas vezes em uma semana.
+
+**Diga que não fabricamos, e diga rápido.** Compensado, naval e MDF não são
+nossos, e enrolar queima o lead e o seu tempo.
+
+A diferença que o cliente entende:
+
+> *"Aqui a chapa é de madeira colada, régua a régua, sem lâmina e sem miolo."*
+
+**Nunca diga que a teca tem acústica melhor que o compensado.** Não existe dado
+que sustente isso, e em caixa acústica o consenso do mercado é compensado ou
+MDF, por três motivos: a maciça não tem propriedade uniforme ao longo da peça,
+a fibra contínua pode conduzir onda e gerar cancelamento de fase, e maciça
+trabalha com a umidade, o que abre junta e vaza ar. Falar de acústica com
+fabricante de caixa é invadir o terreno dele e perder a conversa inteira.
+
+### O argumento que funciona com fabricante de equipamento musical
+
+A Hands Custom, fabricante de pedalboards, é cliente nossa. O Gabriel, do setor
+de compras deles, compra painel de teca em consumo mensal. O produto premium
+deles é feito em **teca mosaico com estrutura em alumínio**, com a madeira
+aparente.
+
+Use isso, sem empurrar:
+
+> **01** Legal, independente de qual material irá seguir no seu projeto, te
+> desejo boa sorte.
+>
+> **02** Mas você me fez lembrar de um dos nossos clientes que fabrica
+> instrumentos musicais, a Hands Custom. Se liga nesses pedalboards:
+> https://handscustom.com.br/collections/pedalboards
+>
+> **03** Ele usa a teca pela estética diferenciada que ela entrega. E como os
+> nossos painéis são feitos com madeira seca em estufa, com umidade em torno de
+> 8 a 12%, isso também contribui com a estabilidade acústica do material.
+>
+> **04** Não sei se para o seu projeto específico teria a mesma performance,
+> mas lembrei e achei interessante te mostrar.
+>
+> **05** Grande abraço meu amigo e se ficar alguma dúvida é só me chamar.
+
+**Por que funciona.** O bloco 01 solta o lead, e lead solto baixa a guarda. O
+04 admite que pode não servir, que é o oposto de empurrar. E o 03 fica no que é
+verdade e está na nossa especificação, a secagem em estufa de 8 a 12%, que vale
+para as três espécies.
+
+**Onde a teca realmente compete em caixa acústica.** Não na estrutura, que é
+compensado mesmo, e sim no **acabamento aparente**, frente, laterais e
+detalhes. É onde o cliente final paga caro, e é o mesmo papel que ela cumpre no
+pedalboard da Hands.
+
 ### As três cartas guardadas
 
 Corte na medida, catálogo e fotos dos painéis seguem a mesma regra. **Nenhum
