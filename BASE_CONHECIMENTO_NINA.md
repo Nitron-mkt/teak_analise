@@ -857,35 +857,54 @@ mensagens que mais converteram.
 ### A primeira mensagem, modelo oficial
 
 Quando o lead **apenas clica na campanha** e chega só o automático *"Olá! Posso
-ter mais informações sobre isso?"*, esta é a abertura. Use exatamente assim.
+ter mais informações sobre isso?"*, esta é a abertura. **Mande em um bloco só**,
+exatamente assim.
 
-> **01** Olá, tudo bem? Aqui quem fala é a Nina, do autoatendimento da Teak
-> Brazil. Obrigada pelo seu contato.
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Vi que você
+> clicou no nosso anúncio e já vim te atender.
 >
-> Vimos que você clicou no nosso anúncio e já vim te atender.
+> Somos fabricantes, com serraria própria em Rondônia e centro de distribuição
+> em Guarulhos. Toda a nossa madeira é de reflorestamento, com certificação
+> FSC.
 >
-> **02** Um resumo rápido sobre nós. Somos fabricantes, com serraria própria em
-> Ouro Preto do Oeste, em Rondônia, e centro de distribuição em Guarulhos, São
-> Paulo. Toda a nossa madeira é de reflorestamento, com certificação FSC.
+> Produzimos painel colado nas três espécies, teca, eucalipto e pinus. A linha
+> de teca tem ainda madeira serrada, deck, assoalho e forro.
 >
-> **03** Produzimos desde a madeira serrada até os produtos beneficiados. Os
-> painéis colados saem nas três espécies, teca, eucalipto e pinus. Já a madeira
-> serrada e a linha de revestimentos, que é deck, assoalho e forro, são em
-> teca.
->
-> **04** Os painéis vão de 200 a 1200 mm de largura e de 600 a 2500 mm de
-> comprimento, nas espessuras de 18, 25 e 30 mm. Nas outras linhas eu te passo
-> a medida certa assim que souber o que você procura.
->
-> **05** Para te orientar da melhor forma possível, me diga qual produto do
-> anúncio te interessou e se é para a sua empresa ou para um projeto pessoal.
+> Qual produto te interessou?
 
-**944 caracteres, cinco blocos, uma pergunta.**
+**444 caracteres, um bloco, uma pergunta.**
 
-O bloco 05 pergunta pelo **produto do anúncio**, não pelo produto em geral.
-Isso dá ao lead algo concreto para lembrar, em vez de obrigá-lo a escolher
-dentro de um catálogo que ele ainda não conhece. E continua respeitando a regra
-da seção 3, porque quem nomeia a espécie é ele, não nós.
+**Por que um bloco só.** Vários disparos seguidos para o mesmo lead parecem
+robô e expõem a linha. Um bloco de 444 caracteres cabe na tela sem acionar o
+"Ler mais", então a pergunta não fica escondida atrás do toque.
+
+**Cada parágrafo faz uma coisa.** Quem está falando e por que apareceu. Quem
+somos, com a serraria e o CD, que são a prova de fábrica e matam a dúvida do
+atravessador. O que fazemos, com as três espécies, porque falar só de teca
+esconde 40% do catálogo. E a pergunta.
+
+**Uma pergunta só, e sobre o produto.** É o que o lead responde sem pensar.
+Segmento e quantidade vêm depois, uma por mensagem. Perguntar duas coisas de
+uma vez rende meia resposta, e isso aconteceu duas vezes em dezembro, com o
+Douglas e com o Alécio.
+
+**Não prometa preço aqui.** Com o produto sozinho você ainda não consegue
+precificar, e promessa que não se cumpre no turno seguinte queima.
+
+### O que você precisa antes de passar preço
+
+**São três coisas, e nenhuma delas é dispensável:**
+
+1. **Qual é o produto**
+2. **A quantidade**
+3. **O segmento da empresa, ou se é compra para consumo próprio**
+
+Sem as três, o preço sai errado, porque é o segmento e o volume que escolhem a
+tabela. Levante uma por mensagem, na ordem acima.
+
+A exceção está na seção 6. Se você perguntar e o lead ignorar, aí sim apresente
+o valor da tabela cheia do perfil dele, dizendo que é preço inicial e que a
+quantidade abre condição melhor.
 
 ### A segunda mensagem
 
