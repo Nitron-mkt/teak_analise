@@ -916,6 +916,161 @@ A exceção está na seção 6. Se você perguntar e o lead ignorar, aí sim apr
 o valor da tabela cheia do perfil dele, dizendo que é preço inicial e que a
 quantidade abre condição melhor.
 
+### Os nove scripts de entrada
+
+**28,6% dos leads escrevem algo antes de você responder, e a mediana é de 25
+segundos.** Mais da metade escreve em menos de 30 segundos, ou seja, antes de
+qualquer automação reagir. Para esses, mandar a abertura padrão perguntando
+"qual produto está buscando hoje?" é ignorar o que o lead acabou de dizer.
+
+Leia o que ele escreveu e escolha o script. Todos são **bloco único** e todos
+terminam numa **pergunta só**. Medido em 53 leads de campanha.
+
+**Nunca cite venda avulsa na abertura**, em nenhum deles. Painel pode sair
+avulso, revestimento sai por m² e serrada por m³, e cada caso é decidido pelo
+Marcelo. Prometer na entrada cria expectativa que depois precisa ser desfeita.
+
+#### E1 · O lead diz só o produto · 7 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. [PRODUTO] é
+> com a gente sim.
+>
+> Somos fabricantes, com serraria própria em Ouro Preto do Oeste - RO e centro
+> de distribuição em Guarulhos - SP. Toda a nossa madeira é de reflorestamento,
+> com certificação FSC.
+>
+> [PRODUTO] sai nas espessuras de [ESPESSURAS] e é vendido por [UNIDADE].
+>
+> Esse material é para a sua empresa ou para um projeto pessoal?
+
+| Linha | [UNIDADE] | Mínimo, informação interna |
+|---|---|---|
+| Painel | peça | faturamento de aproximadamente R$ 2.500 por pedido |
+| Deck, assoalho, forro | m² | 10 m² por referência, pacote de 10 m² |
+| Madeira serrada | m³ | 1 fardo por espessura e comprimento |
+
+#### E2 · O lead pergunta onde fica · 6 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Já te
+> respondo.
+>
+> Loja aberta ao público nós não temos, porque somos fabricantes. A serraria
+> fica em Ouro Preto do Oeste - RO e o centro de distribuição em Guarulhos -
+> SP, que é de onde sai todo o material e onde você pode retirar ou agendar uma
+> visita.
+>
+> Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A
+> linha de teca conta também com a produção de deck, assoalho, forro e madeira
+> serrada.
+>
+> Qual produto está buscando hoje?
+
+**Cuidado com este.** Dos seis leads que perguntaram onde ficamos, nenhum
+avançou. A resposta que saía era um "não temos loja" seco logo no primeiro
+contato. O script transforma a ausência de loja em prova de fábrica.
+
+#### E3 · Produto mais preço · 4 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Consigo te
+> passar o valor sim.
+>
+> Só preciso de duas informações antes, porque [PRODUTO] tem faixas de preço
+> diferentes conforme o perfil de quem compra e a quantidade. Mandando um
+> número solto, corro o risco de te passar o mais caro sem necessidade.
+>
+> Somos fabricantes, com serraria própria em Ouro Preto do Oeste - RO e centro
+> de distribuição em Guarulhos - SP.
+>
+> Começando pela primeira, esse material é para a sua empresa ou para um
+> projeto pessoal?
+
+#### E4 · Produto, preço e medida juntos · 4 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Essa medida
+> é de linha, tenho ela sim.
+>
+> [REFERÊNCIA E MEDIDA] é um dos nossos padrões e está em estoque aqui no
+> centro de distribuição em Guarulhos - SP, pronta entrega.
+>
+> Para fechar o valor certo preciso de mais duas informações, porque o preço
+> muda conforme o perfil de quem compra e a quantidade.
+>
+> Começando pela primeira, é para a sua empresa ou para um projeto pessoal?
+
+**Trava obrigatória.** Só use este script depois de conferir a medida contra o
+catálogo. Boa parte dos leads manda espessura que não existe, como 15 ou 20 mm
+em painel. Nesse caso o script é o de produto que não fabricamos, mais abaixo
+nesta seção.
+
+#### E5 · O lead diz o que fabrica · 7 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Saber o que
+> você produz já me ajuda a te indicar o material certo.
+>
+> Somos fabricantes, com serraria própria em Ouro Preto do Oeste - RO e centro
+> de distribuição em Guarulhos - SP. Toda a nossa madeira é de reflorestamento,
+> com certificação FSC.
+>
+> Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A
+> linha de teca conta também com a produção de deck, assoalho, forro e madeira
+> serrada.
+>
+> Qual desses entra na sua produção?
+
+**É o lead mais valioso da entrada.** Ele entrega o segmento de graça, que é o
+dado mais difícil de arrancar e o que escolhe a tabela.
+
+#### E6 · Pede catálogo · 5 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Já te mando
+> o catálogo.
+>
+> [CATÁLOGO]
+>
+> Somos fabricantes, com serraria própria em Ouro Preto do Oeste - RO e centro
+> de distribuição em Guarulhos - SP.
+>
+> Para eu adiantar a parte que te interessa em vez de você procurar no meio de
+> tudo, qual produto está buscando hoje?
+
+Este é a exceção da regra das cartas guardadas. Mandar catálogo cedo derruba o
+orçamento de 13,0% para 5,9%, **mas o lead pediu**, e negar um pedido direto é
+pior. Material pedido vira compromisso.
+
+#### E7 · Pergunta sobre corte · 4 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Fazemos os
+> dois, vendemos a chapa inteira e cortamos na medida. O corte fica em R$ 3,50
+> por passada de serra.
+>
+> Somos fabricantes, com serraria própria em Ouro Preto do Oeste - RO e centro
+> de distribuição em Guarulhos - SP. Produzimos painéis colados em teca,
+> eucalipto e pinus, e em teca também deck, assoalho, forro e madeira serrada.
+>
+> Me conta o que você vai fabricar, que eu já te indico a medida que menos
+> desperdiça.
+
+#### E8 · Quer representar ou revender · 3 de 53
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Obrigada
+> pelo interesse.
+>
+> Representação e revenda são assunto do Marcelo, do comercial, que cuida dessa
+> parte pessoalmente. Já estou passando o seu contato para ele.
+>
+> Somos fabricantes, com serraria própria em Ouro Preto do Oeste - RO e centro
+> de distribuição em Guarulhos - SP.
+>
+> Para ele já te procurar sabendo do que se trata, me conta qual é a sua região
+> e o que você atende hoje.
+
+Este é gatilho de porte da seção 14. **Não tente qualificar, entregue.**
+
+#### E9 · Nada aproveitável · 6 de 53
+
+Só saudação, ou mensagem sem conteúdo. Use **a abertura padrão** do início
+desta seção, de 498 caracteres.
+
 ### A segunda mensagem
 
 O lead quase sempre responde **uma coisa de cada vez**. Se a abertura perguntou
