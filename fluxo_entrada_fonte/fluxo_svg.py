@@ -90,41 +90,4 @@ p.append(cx(R, 948, 740, 118, 'sla', 'O QUE MAIS PESA, MEDIDO',
 
 p.append('</svg>')
 svg = '\n'.join(p)
-
-leg = [('ini','Entrada'),('sla','Tempo e dados'),('dec','Decisão'),
-       ('scr','Script da Nina'),('reg','Regra interna'),('mar','Limite ou passagem')]
-legh = ''.join(f'<span class="lg"><i style="background:{C[k][1]};border-color:{C[k][0]}"></i>{t}</span>' for k,t in leg)
-
-html = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
-<title>Fluxo de Entrada</title>
-<style>
-@page{{size:A4 landscape;margin:0}}
-*{{box-sizing:border-box;margin:0;padding:0}}
-body{{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-background:#fff;color:#14171a;width:297mm;height:210mm;padding:7mm 8mm 5mm;
-display:flex;flex-direction:column;overflow:hidden}}
-.hd{{display:flex;justify-content:space-between;align-items:flex-end;
-border-bottom:1.1pt solid #14171a;padding-bottom:2mm;margin-bottom:2.6mm}}
-h1{{font-size:13.5pt;letter-spacing:.05em;font-weight:800}}
-.sub{{font-size:7.6pt;color:#50565d;margin-top:.7mm}}
-.meta{{text-align:right;font-size:6.8pt;color:#50565d;line-height:1.45}}
-.meta b{{color:#14171a}}
-.cv{{flex:1;min-height:0}} .cv svg{{width:100%;height:100%;display:block}}
-.ft{{margin-top:2mm;border-top:.5pt solid #d8dbdf;padding-top:1.8mm;
-display:flex;justify-content:space-between;align-items:center;gap:5mm}}
-.lgs{{display:flex;flex-wrap:wrap;gap:1mm 3.6mm}}
-.lg{{font-size:6.6pt;display:flex;align-items:center;gap:1mm;color:#3a4046}}
-.lg i{{width:2.8mm;height:2.8mm;border:.9pt solid;display:inline-block;border-radius:.5mm}}
-.nt{{font-size:6.4pt;color:#50565d;text-align:right}}
-</style></head><body>
-<div class="hd">
-<div><h1>NINA &middot; FLUXO DE ENTRADA</h1>
-<div class="sub">O que fazer nos primeiros 60 segundos depois do clique na campanha</div></div>
-<div class="meta"><b>Base de Conhecimento Nina</b><br>
-Medido em 20.216 mensagens, 276 leads de campanha e 53 que escreveram por conta própria</div></div>
-<div class="cv">{svg}</div>
-<div class="ft"><div class="lgs">{legh}</div>
-<div class="nt">A ordem dos nove scripts é de prioridade. Quando o lead cai em mais de um, vale o de cima.</div></div>
-</body></html>'''
-open('/tmp/claude-0/-home-user-teak-analise/93138419-2a12-5faf-9c63-b83edfd5b241/scratchpad/fluxo2/fluxo.html','w',encoding='utf-8').write(html)
-print('ok')
+SVG = svg

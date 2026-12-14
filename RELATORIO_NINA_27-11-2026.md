@@ -1,5 +1,31 @@
 # Relatório Nina · 27 de novembro de 2026
 
+> ## Correção, 14 de dezembro de 2026
+>
+> **Este relatório é o registro do que se viu em 27 de novembro, em seis
+> leads. Ele está mantido como estava, mas duas das conclusões dele não
+> sobreviveram à medição maior que veio depois. Onde este documento divergir da
+> base de conhecimento, vale a base.**
+>
+> **O que se confirmou.** A abertura de 1.033 caracteres sem acento, em bloco
+> único e com duas perguntas, era o problema. Encurtar, acentuar e perguntar
+> uma coisa só foi a direção certa.
+>
+> **O que mudou.** A recomendação daqui era quebrar em quatro blocos. A base
+> hoje manda **um bloco só**, porque vários disparos seguidos para o mesmo
+> número parecem robô e expõem a linha. O alvo de 450 caracteres virou **498**,
+> depois de sete ajustes com o Marcelo.
+>
+> **O que não se sustentou.** Seis leads não provam tamanho de abertura. A
+> medição de dezembro, em 173 leads que só mandaram o automático, mostrou que
+> abertura abaixo de 200 caracteres responde pior e não vira negócio. O ganho
+> não estava em encurtar, estava em tirar o enfeite e manter as quatro coisas
+> que importam, quem fala, a prova de fábrica, o que fabricamos e a pergunta.
+>
+> O que de fato pesa, medido em 213 leads, é **a velocidade**. Resposta em até
+> uma hora dá 56,4% de resposta contra 26,9% acima de 24 horas. Isto o
+> relatório acertou.
+
 Seis leads da campanha, acompanhados mensagem a mensagem no GHL.
 Todos os horários em Brasília. Os carimbos do GHL estão em UTC e foram
 convertidos.

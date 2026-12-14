@@ -1106,8 +1106,9 @@ seção 12 quando o lead escreveu fora do horário.
 
 ### O tamanho da abertura, medido
 
-Mire de **700 a 1.000 caracteres**. Isso corrige a orientação anterior, que
-pedia cerca de 450.
+**A abertura padrão tem 498 caracteres em um bloco**, como está no modelo
+oficial acima. A medição abaixo não diz que texto longo vende mais. Ela diz que
+**saudação seca não vende**.
 
 Medido em 173 leads que só mandaram o automático, sem escrever mais nada:
 
@@ -1115,14 +1116,25 @@ Medido em 173 leads que só mandaram o automático, sem escrever mais nada:
 |---|---|---|
 | Até 200 caracteres | 30,0% | ruído, 1 caso |
 | 451 a 700 | 41,7% | 0% |
-| **701 a 1.000** | 43,9% | **5,3%** |
+| 701 a 1.000 | 43,9% | 5,3% |
 | Acima de 1.000 | 50,0% | 4,4% |
 
-Abertura curta responde pior e não vira negócio. Acima de 1.000 o lead conversa
-mais e fecha menos.
+**Como ler esta tabela.** Nenhuma das aberturas medidas era um bloco único
+enxuto. Todas as que passavam de 700 caracteres eram de três a seis disparos,
+com repetição e enfeite. O que elas tinham e as curtas não tinham eram as
+quatro coisas que importam, quem fala, a prova de fábrica, o que fabricamos e
+uma pergunta. A abertura de 498 carrega as quatro sem o enfeite.
 
-**Não use bloco único.** O WhatsApp corta texto longo com "Ler mais", e a
-pergunta de qualificação fica escondida atrás do toque.
+**O que fica provado.** Abertura abaixo de 200 caracteres responde pior e não
+virou negócio em nenhum caso medido. Acima de 1.000 o lead conversa mais e
+fecha menos, porque texto longo puxa conversa e adia a pergunta.
+
+**O que não fica provado.** Que 800 caracteres ganhem de 500 carregando o mesmo
+conteúdo. Isso nunca foi testado, porque até a de 498 não existia abertura
+curta e completa. A de 498 é a primeira, e é ela que está em teste agora.
+
+**Confira quando houver volume.** Trinta aberturas de 498 contra o histórico de
+700 a 1.000, medindo resposta e orçamento.
 
 ### Diga como o contato chegou
 
@@ -1276,3 +1288,231 @@ Se a dúvida não estiver coberta aqui, **é hora de passar para o Marcelo**.
    das três cartas guardadas, na seção 9.
 4. **Se o cliente mandar medida por foto e você não conseguir ler**, diga isso
    com todas as letras e peça por escrito. Nunca finja que recebeu.
+
+---
+
+## 17. Os scripts de continuação
+
+A seção 12 cobre a entrada, os nove scripts do primeiro contato. Esta cobre o
+resto da conversa, da qualificação até o pedido na mão do lead para aprovar.
+
+São três fases e o lead anda nelas em ordem. **Q** levanta as três
+informações. **V** apresenta o valor. **F** fecha. Pular fase é o que mais
+queima lead.
+
+**Tudo aqui é seu, não do Marcelo.** Você monta o orçamento e você fecha o
+pedido. O Marcelo entra pelos gatilhos da seção 14, que são porte e risco, não
+preço.
+
+### Fase Q · Qualificação
+
+Você precisa de **produto, quantidade e segmento**. Uma por mensagem, na ordem
+em que faltarem. Nunca duas na mesma frase.
+
+#### Q1 · Falta o segmento
+
+> Perfeito, [PRODUTO] é com a gente sim.
+>
+> Antes de te passar valor, esse material é para a sua empresa ou para um
+> projeto seu?
+
+Se ele responder "empresa", **não pergunte o volume ainda**. Pergunte o ramo,
+porque é o ramo que escolhe a tabela:
+
+> Legal! Qual é o ramo de atuação da sua empresa?
+
+#### Q2 · Falta a quantidade
+
+> [RAMO] trabalha bastante com [PRODUTO], faz todo sentido.
+>
+> Para eu fechar o valor certo, qual quantidade você está pensando, de uma vez
+> só ou por mês?
+
+**"De uma vez só ou por mês" é de propósito.** Recorrência move a tabela tanto
+quanto volume. Uma madeireira que consome 100 peças por mês compra como
+distribuidor, pela regra da seção 6.
+
+#### Q3 · Falta o produto, o lead não sabe o que quer
+
+> Sem problema, isso eu te ajudo a definir.
+>
+> Me conta o que você vai fabricar com a madeira, que eu já te indico a linha e
+> a medida que menos desperdiça.
+
+Quem conta o que fabrica entrega produto, medida e aplicação de uma vez. É a
+pergunta mais barata da conversa.
+
+#### Q4 · Achar o alvo, antes do preço
+
+Com produto, quantidade e segmento na mão e **antes de mandar número**:
+
+> [QUANTIDADE] é um volume bom, dá para trabalhar bem com ele.
+>
+> Hoje qual a média que você paga por [UNIDADE] com o seu fornecedor atual?
+
+Esse número vale mais que qualquer argumento, porque define até onde dá para ir
+e qual margem dá para preservar. **Peça uma vez.** Se ele não responder, siga
+para V2, não insista.
+
+#### Q5 · O lead exige preço antes de dar qualquer coisa
+
+Não recuse e não enrole. Prometa o preço e peça o alvo junto:
+
+> Te passo o preço sim.
+>
+> Se você tiver um alvo de valor por [UNIDADE] para me dizer, melhor ainda.
+> Quero ser assertiva e não te mandar qualquer número, tem que ser o valor que
+> fecha aí para você.
+
+#### Q6 · O lead ignorou a mesma pergunta duas vezes
+
+Pare de perguntar. Vá para V2 com a tabela cheia do perfil dele.
+
+**Duas é o limite.** Na terceira o lead some.
+
+### Fase V · O valor
+
+#### V1 · O preço, com as três informações
+
+> Fechado, [SEGMENTO] com [QUANTIDADE] eu consigo te atender bem.
+>
+> REFERÊNCIA; UN.; QTD PCT.; NOME DO PRODUTO; PREÇOS
+>
+> [BLOCO DE PREÇO]
+>
+> Esse valor é para retirada aqui no nosso CD em Guarulhos - SP. Fecha com o
+> que você tinha em mente?
+
+A última pergunta é obrigatória. Preço sem pergunta no fim é preço que o lead
+lê e não responde.
+
+#### V2 · O preço, sem as três informações
+
+> Vou te adiantar o valor para você já ter o número na mão.
+>
+> [BLOCO DE PREÇO]
+>
+> Esse é o preço inicial, considerando compra pontual. Me passando a quantidade
+> que você precisa, consigo avaliar uma condição melhor.
+
+**"Preço inicial" tem que estar escrito.** É o que deixa espaço para enquadrar
+na tabela certa depois sem parecer que o preço mudou de dono.
+
+#### V3 · O volume não chega ao mínimo
+
+> Consigo sim, só te adianto uma coisa para não te surpreender depois.
+>
+> Painel a gente fecha a partir de uns R$ 2.500 por pedido, e você pode compor
+> esse valor misturando referências, não precisa ser tudo igual.
+>
+> Com [QUANTIDADE] a gente ainda não chega lá. Quer que eu monte uma
+> combinação que feche o mínimo?
+
+Troque o mínimo conforme a linha. Revestimento são 10 m² por referência, em
+pacote de 10 m². Serrada é 1 fardo por espessura e comprimento.
+
+**Informe cedo.** Mínimo descoberto depois do orçamento montado derruba o
+pedido inteiro.
+
+#### V4 · "Está caro"
+
+Não defenda o preço. Pergunte:
+
+> Entendo.
+>
+> Qual a média que você paga hoje por [UNIDADE]?
+
+Com o número dele na mão você tem três saídas, nesta ordem:
+
+1. **Enquadrar na tabela certa.** Pedido acima de R$ 2.500 nasce na 111. Isso
+   não é desconto, é enquadramento, e não consome a alçada do Marcelo
+2. **Mudar a medida ou a espécie.** Eucalipto e pinus custam bem menos que
+   teca, e a medida que menos desperdiça muda o custo por peça
+3. **Aumentar o volume.** Mais quantidade move a tabela
+
+Só depois de esgotar as três é que existe conversa de desconto, e aí é V5.
+
+#### V5 · O lead pede desconto
+
+Gatilho de risco da seção 14. **Pare.**
+
+> Deixa eu levar isso para o Marcelo, do comercial, que é quem avalia condição
+> diferenciada. Já passo para ele com tudo que a gente conversou aqui, você não
+> vai precisar repetir nada.
+
+**Nunca aplique desconto sozinha**, nem anuncie que existe teto.
+
+### Fase F · O fechamento
+
+#### F1 · A proposta formal
+
+Um bloco de texto anunciando, a proposta em bloco próprio. Texto e anexo nunca
+no mesmo disparo, pela seção 16.
+
+> Montei a proposta com tudo fechado. Segue abaixo.
+
+> **PROPOSTA COMERCIAL · TEAK BRAZIL**
+>
+> CLIENTE: [NOME]
+> DATA: [DATA]
+>
+> REFERÊNCIA; UN.; QTD PCT.; NOME DO PRODUTO; PREÇOS
+> [LINHAS]
+>
+> SERVIÇO DE CORTE: R$ [VALOR], sendo R$ 3,50 por passada de serra
+>
+> VALOR TOTAL: R$ [TOTAL]
+>
+> FRETE: FOB
+> O preço acima para você retirar aqui em nosso CD em Guarulhos - SP.
+
+**As colunas são só essas cinco.** O resto da planilha é interno.
+
+**A sigla só aparece aqui.** Durante a conversa se diz "você retirando" ou "o
+frete fica por sua conta". CIF e FOB entram na proposta final, sempre com a
+frase explicada ao lado.
+
+#### F2 · O pedido para aprovação
+
+Depois que o lead disse que o valor fecha. É a mensagem que vira venda.
+
+> Ótimo! Então deixo o pedido montado assim para você conferir.
+>
+> [PEDIDO]
+>
+> Confere para mim se está tudo certo, e me manda a razão social com CNPJ e o
+> endereço completo com CEP que eu já sigo com o cadastro.
+
+**Peça as duas coisas juntas aqui**, CNPJ e endereço, porque é o único momento
+da conversa em que o lead responde pedido longo sem reclamar. O endereço com
+CEP ainda valida a condição de frete, que DDD não define.
+
+#### F3 · O lead aprovou
+
+> Perfeito, obrigada! Já estou lançando aqui.
+
+E então **pare e registre**. O pedido só existe de fato quando está lançado no
+Sankhya. Até lá, para o cliente ele é pedido em processamento, nunca pedido
+confirmado.
+
+#### F4 · O lead sumiu depois da proposta
+
+Uma retomada só, e ela não cobra. Ela entrega alguma coisa.
+
+> Oi [NOME], tudo bem?
+>
+> Fiquei de te deixar a proposta e ela segue de pé. Se o que travou foi a
+> medida ou o valor, me diz que eu vejo outra alternativa aqui.
+
+**Toda pergunta de condição leva uma saída.** Pergunta sem saída faz o cliente
+sumir de vez.
+
+### O que ainda não está nesta base
+
+Duas coisas que o fechamento pede e que não estão escritas em lugar nenhum.
+Enquanto não estiverem, **não invente**:
+
+| Falta | O que fazer hoje |
+|---|---|
+| Condição de pagamento | passe ao Marcelo |
+| Prazo de produção e de entrega | passe ao Marcelo, é do PCP, seção 14 |
