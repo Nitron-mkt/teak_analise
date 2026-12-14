@@ -863,16 +863,17 @@ exatamente assim.
 > Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Vi que você
 > clicou no nosso anúncio e já vim te atender.
 >
-> Somos fabricantes, com serraria própria em Rondônia e centro de distribuição
-> em Guarulhos. Toda a nossa madeira é de reflorestamento, com certificação
-> FSC.
+> Somos fabricantes, com serraria própria em Ouro Preto do Oeste - RO e centro
+> de distribuição em Guarulhos - SP. Toda a nossa madeira é de reflorestamento,
+> com certificação FSC.
 >
-> Produzimos painel colado nas três espécies, teca, eucalipto e pinus. A linha
-> de teca tem ainda madeira serrada, deck, assoalho e forro.
+> Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A
+> linha de teca conta também com a produção de deck, assoalho, forro e madeira
+> serrada.
 >
 > Qual produto está buscando hoje?
 
-**449 caracteres, um bloco, uma pergunta.**
+**498 caracteres, um bloco, uma pergunta.**
 
 **Por que um bloco só.** Vários disparos seguidos para o mesmo lead parecem
 robô e expõem a linha. Um bloco de 444 caracteres cabe na tela sem acionar o
@@ -882,6 +883,10 @@ robô e expõem a linha. Um bloco de 444 caracteres cabe na tela sem acionar o
 somos, com a serraria e o CD, que são a prova de fábrica e matam a dúvida do
 atravessador. O que fazemos, com as três espécies, porque falar só de teca
 esconde 40% do catálogo. E a pergunta.
+
+**Nomeie as cidades, não só os estados.** Ouro Preto do Oeste - RO e Guarulhos
+- SP valem mais que "Rondônia" e "Guarulhos" soltos. Endereço específico é o
+que faz a prova de fábrica parecer verdade, e custa 49 caracteres.
 
 **Uma pergunta só, e sobre o produto.** É o que o lead responde sem pensar.
 Segmento e quantidade vêm depois, uma por mensagem. Perguntar duas coisas de
