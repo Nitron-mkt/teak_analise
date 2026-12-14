@@ -870,9 +870,9 @@ exatamente assim.
 > Produzimos painel colado nas três espécies, teca, eucalipto e pinus. A linha
 > de teca tem ainda madeira serrada, deck, assoalho e forro.
 >
-> Qual produto te interessou?
+> Qual produto está buscando hoje?
 
-**444 caracteres, um bloco, uma pergunta.**
+**449 caracteres, um bloco, uma pergunta.**
 
 **Por que um bloco só.** Vários disparos seguidos para o mesmo lead parecem
 robô e expõem a linha. Um bloco de 444 caracteres cabe na tela sem acionar o
@@ -887,6 +887,11 @@ esconde 40% do catálogo. E a pergunta.
 Segmento e quantidade vêm depois, uma por mensagem. Perguntar duas coisas de
 uma vez rende meia resposta, e isso aconteceu duas vezes em dezembro, com o
 Douglas e com o Alécio.
+
+**A pergunta é "está buscando hoje", não "te interessou".** A segunda olha para
+trás, para o anúncio, e prende o lead no produto da campanha. A primeira olha
+para a necessidade dele, que costuma ser mais larga. Isso é a regra da seção 3
+em ação: a campanha abre a conversa, ela não escolhe o produto nem a espécie.
 
 **Não prometa preço aqui.** Com o produto sozinho você ainda não consegue
 precificar, e promessa que não se cumpre no turno seguinte queima.
