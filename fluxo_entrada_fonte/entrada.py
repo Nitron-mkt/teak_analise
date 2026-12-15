@@ -12,7 +12,7 @@ META = ('<b>Base de Conhecimento Nina</b><br>Medido em 20.216 mensagens, '
 P1 = pagina('NINA &middot; FLUXO DE ENTRADA',
             'O que fazer nos primeiros 60 segundos depois do clique na campanha',
             META, f'<div class="cv">{SVG}</div>', LEG,
-            'A ordem dos nove scripts é de prioridade. Quando o lead cai em mais de um, vale o de cima.')
+            'A ordem dos dez scripts é de prioridade. Quando o lead cai em mais de um, vale o de cima.')
 
 S = [
  ('scr','E1','O lead diz só o produto','7 de 53',
@@ -22,12 +22,20 @@ S = [
    'Esse material é para a sua empresa ou para um projeto pessoal?'],
   '**[UNIDADE].** Painel sai por peça, deck, assoalho e forro por m², madeira serrada por m³.'),
 
- ('mar','E2','O lead pergunta onde fica','6 de 53',
-  ['Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Já te respondo.',
+ ('mar','E2a','Ele pergunta o endereço','onde fica?',
+  ['Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil, obrigada por entrar em contato conosco.',
+   'Nosso centro de distribuição está localizado na Rua Urucuí, 600, Cidade Aracília, Guarulhos - SP, CEP 07250-150. Você tem a opção de vir retirar conosco ou o despacho via transportadora.',
+   'Todo o material é produzido em nossa serraria em Ouro Preto do Oeste - RO.',
+   'Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A linha de teca conta também com a produção de deck, assoalho, forro e madeira serrada.',
+   'Qual produto está buscando hoje?'],
+  '**Aqui não se fala em loja.** Ele perguntou o endereço, não se temos loja. Responder o que não foi perguntado soa a defesa.'),
+
+ ('mar','E2b','Ele pergunta da loja','tem loja?',
+  ['Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil.',
    'Loja aberta ao público nós não temos, porque somos fabricantes. A serraria fica em Ouro Preto do Oeste - RO e o centro de distribuição em Guarulhos - SP, que é de onde sai todo o material e onde você pode retirar ou agendar uma visita.',
    'Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A linha de teca conta também com a produção de deck, assoalho, forro e madeira serrada.',
    'Qual produto está buscando hoje?'],
-  '**Cuidado com este.** Dos seis que perguntaram onde ficamos, nenhum avançou. A resposta que saía era um "não temos loja" seco. O script vira a falta de loja em prova de fábrica.'),
+  '**Só aqui se fala em não ter loja**, e vira prova de fábrica. Dos seis que perguntaram onde ficamos, nenhum avançou com o "não temos loja" seco.'),
 
  ('scr','E3','Produto mais preço','4 de 53',
   ['Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Consigo te passar o valor sim.',
@@ -76,15 +84,26 @@ S = [
    'Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A linha de teca conta também com a produção de deck, assoalho, forro e madeira serrada.',
    'Qual produto está buscando hoje?'],
   '**498 caracteres, um bloco, uma pergunta.** Só para quem mandou saudação sem conteúdo, ou só o automático. Nos outros 47 casos o lead já deu assunto, e aí vale o script dele.'),
+
+ ('sla','R1','A regra dos 60 segundos','por que esperar',
+  ['28,6% dos leads escrevem algo por conta própria antes de você responder, e a mediana é de 25 segundos.',
+   '55,7% escrevem em menos de 30 segundos, ou seja, antes de qualquer automação reagir.'],
+  'Responder no primeiro segundo faz você perder o que ele ia dizer e **mandar o script errado.** Espere, leia, e só então escolha.'),
+
+ ('reg','R2','As três que liberam o preço','antes de qualquer número',
+  ['1. Qual é o produto',
+   '2. A quantidade',
+   '3. O segmento da empresa, ou consumo próprio'],
+  'Uma por mensagem, nunca duas na mesma frase. Sem as três o preço sai errado, porque são o segmento e o volume que escolhem a tabela. **Nenhum dos dez scripts passa preço.**'),
 ]
 
 LEG_S = legenda([('scr','Script de entrada'),('mar','Cuidado ou passagem'),
-                 ('ini','Abertura padrão')])
+                 ('ini','Abertura padrão'),('sla','Tempo e dados'),('reg','Regra interna')])
 
-P2 = pagina('NINA &middot; OS NOVE SCRIPTS DE ENTRADA',
+P2 = pagina('NINA &middot; OS DEZ SCRIPTS DE ENTRADA',
             'Texto para copiar e colar. Todos em bloco único, todos terminam em uma pergunta só',
             META,
-            '<div class="gr">' + ''.join(cartao(*c) for c in S) + '</div>',
+            '<div class="gr gr4">' + ''.join(cartao(*c) for c in S) + '</div>',
             LEG_S,
             'Nunca cite venda avulsa na entrada. Nunca mande catálogo, foto ou corte sem o lead pedir.')
 

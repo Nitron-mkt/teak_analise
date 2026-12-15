@@ -45,6 +45,12 @@ h1{font-size:13.5pt;letter-spacing:.05em;font-weight:800}
 .cv{flex:1;min-height:0}
 .cv svg{width:100%;height:100%;display:block}
 .gr{flex:1;min-height:0;display:grid;gap:2.6mm;grid-template-columns:repeat(3,1fr)}
+.gr4{grid-template-columns:repeat(4,1fr);gap:2.2mm}
+.gr4 .ch{padding:1.1mm 1.6mm;gap:1.1mm}
+.gr4 .cc{font-size:6.9pt} .gr4 .ct{font-size:6.0pt} .gr4 .mk{font-size:5.2pt}
+.gr4 .cb{padding:1.3mm 1.6mm 1.5mm;gap:1.1mm}
+.gr4 .fa{padding-left:1.6mm} .gr4 .fa p{font-size:6.0pt;line-height:1.38}
+.gr4 .nt2{font-size:5.6pt;line-height:1.34}
 .cd{border:1.1pt solid;border-radius:1.4mm;overflow:hidden;display:flex;
 flex-direction:column;min-height:0}
 .ch{padding:1.3mm 2mm;display:flex;align-items:baseline;gap:1.4mm;flex:none}

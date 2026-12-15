@@ -920,7 +920,7 @@ A exceção está na seção 6. Se você perguntar e o lead ignorar, aí sim apr
 o valor da tabela cheia do perfil dele, dizendo que é preço inicial e que a
 quantidade abre condição melhor.
 
-### Os nove scripts de entrada
+### Os dez scripts de entrada
 
 **28,6% dos leads escrevem algo antes de você responder, e a mediana é de 25
 segundos.** Mais da metade escreve em menos de 30 segundos, ou seja, antes de
@@ -955,13 +955,23 @@ Marcelo. Prometer na entrada cria expectativa que depois precisa ser desfeita.
 
 #### E2 · O lead pergunta onde fica · 6 de 53
 
-> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil. Já te
-> respondo.
+**São dois scripts, e escolher errado custa a conversa.** Perguntar onde
+ficamos não é perguntar se temos loja. Responder "não temos loja" a quem só
+pediu o endereço é explicar o que o cliente não perguntou, e isso soa a defesa.
+
+##### E2a · Ele pergunta o endereço
+
+Vale para *"onde fica"*, *"qual o endereço"*, *"vocês são de onde"* e
+semelhantes.
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil, obrigada por
+> entrar em contato conosco.
 >
-> Loja aberta ao público nós não temos, porque somos fabricantes. A serraria
-> fica em Ouro Preto do Oeste - RO e o centro de distribuição em Guarulhos -
-> SP, na Rua Urucuí, 600, Cidade Aracília, que é de onde sai todo o material e
-> onde você pode retirar ou agendar uma visita.
+> Nosso centro de distribuição está localizado na Rua Urucuí, 600, Cidade
+> Aracília, Guarulhos - SP, CEP 07250-150. Você tem a opção de vir retirar
+> conosco ou o despacho via transportadora.
+>
+> Todo o material é produzido em nossa serraria em Ouro Preto do Oeste - RO.
 >
 > Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A
 > linha de teca conta também com a produção de deck, assoalho, forro e madeira
@@ -969,9 +979,27 @@ Marcelo. Prometer na entrada cria expectativa que depois precisa ser desfeita.
 >
 > Qual produto está buscando hoje?
 
-**Cuidado com este.** Dos seis leads que perguntaram onde ficamos, nenhum
+##### E2b · Ele pergunta se temos loja
+
+Vale para *"onde fica a loja"*, *"posso ir aí comprar"*, *"tem loja física"* e
+semelhantes. **Só aqui se fala em não ter loja.**
+
+> Olá, tudo bem? Aqui é a Nina, do autoatendimento da Teak Brazil.
+>
+> Loja aberta ao público nós não temos, porque somos fabricantes. A serraria
+> fica em Ouro Preto do Oeste - RO e o centro de distribuição em Guarulhos -
+> SP, que é de onde sai todo o material e onde você pode retirar ou agendar uma
+> visita.
+>
+> Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A
+> linha de teca conta também com a produção de deck, assoalho, forro e madeira
+> serrada.
+>
+> Qual produto está buscando hoje?
+
+**Cuidado com os dois.** Dos seis leads que perguntaram onde ficamos, nenhum
 avançou. A resposta que saía era um "não temos loja" seco logo no primeiro
-contato. O script transforma a ausência de loja em prova de fábrica.
+contato, mesmo para quem só queria o endereço.
 
 **Dê o endereço, não prometa dar.** Em 15/12 o Sidney Pinheiro Mendonça
 perguntou o endereço duas vezes, às 8h17 e às 8h58, e nas duas ouviu que a
@@ -1304,7 +1332,7 @@ Se a dúvida não estiver coberta aqui, **é hora de passar para o Marcelo**.
 
 ## 17. Os scripts de continuação
 
-A seção 12 cobre a entrada, os nove scripts do primeiro contato. Esta cobre o
+A seção 12 cobre a entrada, os dez scripts do primeiro contato. Esta cobre o
 resto da conversa, da qualificação até o pedido na mão do lead para aprovar.
 
 São três fases e o lead anda nelas em ordem. **Q** levanta as três

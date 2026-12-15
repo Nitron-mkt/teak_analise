@@ -40,7 +40,7 @@ X = L + WB / 2
 
 # ---------------- coluna da esquerda, o caminho ----------------
 p.append(cx(L, 20, WB, 66, 'ini', 'A ENTRADA JÁ SAIU',
-  'Um dos nove scripts foi mandado. Agora começa a qualificação.'))
+  'Um dos dez scripts foi mandado. Agora começa a qualificação.'))
 p.append(seta([(X, 86), (X, 112)]))
 
 p.append(cx(L, 112, WB, 90, 'dec', 'LEVANTE AS TRÊS, UMA POR MENSAGEM', 'Q1 a Q3', 9, 'Q1 a Q3'))

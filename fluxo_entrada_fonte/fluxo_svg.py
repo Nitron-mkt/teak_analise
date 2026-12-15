@@ -54,7 +54,7 @@ E = [
  ('E3', 'PRODUTO + PREÇO', '4 de 53', 'scr', 'Não dê o preço ainda.\nPergunte o segmento.'),
  ('E7', 'PERGUNTA SOBRE CORTE', '4 de 53', 'scr', 'Responda na hora, R$ 3,50 por passada.\nPergunte o que ele vai fabricar.'),
  ('E6', 'PEDE CATÁLOGO', '5 de 53', 'scr', 'Mande o catálogo. Ele pediu.\nPergunte o produto junto.'),
- ('E2', 'PERGUNTA ONDE FICA', '6 de 53', 'scr', 'Vire a falta de loja em prova de fábrica.\nPergunte o produto.'),
+ ('E2', 'PERGUNTA ONDE FICA', '6 de 53', 'scr', 'E2a pediu o endereço, dê o endereço e a retirada.\nE2b perguntou da loja, aí sim vire a falta dela em prova de fábrica.'),
  ('E1', 'DIZ SÓ O PRODUTO', '7 de 53', 'scr', 'Pergunte o segmento.'),
 ]
 y = 482
@@ -70,7 +70,7 @@ R = 820
 p.append(cx(R, 30, 740, 168, 'reg', 'AS TRÊS INFORMAÇÕES QUE LIBERAM O PREÇO',
   '*1. Qual é o produto\n*2. A quantidade\n*3. O segmento da empresa, ou consumo próprio\n\nSem as três o preço sai errado, porque são o segmento e o\nvolume que escolhem a tabela. Levante uma por mensagem.\nSe o lead ignorar duas vezes, passe a tabela cheia do perfil\ndele dizendo que é preço inicial.'))
 
-p.append(cx(R, 214, 740, 134, 'mar', 'NUNCA, EM NENHUM DOS NOVE',
+p.append(cx(R, 214, 740, 134, 'mar', 'NUNCA, EM NENHUM DOS DEZ',
   'Citar venda avulsa. Painel pode, revestimento sai por m² e\nserrada por m³, e cada caso é do Marcelo.\nMandar catálogo, foto ou corte sem o lead pedir.\nPrometer preço sem ter as três informações.\nFazer duas perguntas na mesma mensagem.\n*Dizer que a teca tem acústica melhor que o compensado.'))
 
 p.append(cx(R, 364, 740, 118, 'dec', 'SE A MEDIDA NÃO EXISTE',
@@ -83,7 +83,7 @@ p.append(cx(R, 632, 740, 134, 'mar', 'PASSE AO MARCELO ASSIM QUE IDENTIFICAR',
   'Rede de lojas para marcenaria\nMadeireira\nDistribuidor ou home center\nVolume que justifica uma ligação\n*Nesses quatro, passe mesmo sem o lead ter pedido preço.\nO resto a Nina conduz até o orçamento e até o pedido.'))
 
 p.append(cx(R, 782, 740, 150, 'scr', 'DEPOIS DA ENTRADA, A SEQUÊNCIA',
-  '1. Entrada, um dos nove scripts\n2. O que faltar das três informações, uma por mensagem\n3. O orçamento, no formato REFERÊNCIA, UN., QTD PCT.,\n   NOME DO PRODUTO e PREÇO\n4. O frete, só na proposta final e sem sigla no início\n*Pedido acima de R$ 2.500 nasce na tabela 111.'))
+  '1. Entrada, um dos dez scripts\n2. O que faltar das três informações, uma por mensagem\n3. O orçamento, no formato REFERÊNCIA, UN., QTD PCT.,\n   NOME DO PRODUTO e PREÇO\n4. O frete, só na proposta final e sem sigla no início\n*Pedido acima de R$ 2.500 nasce na tabela 111.'))
 
 p.append(cx(R, 948, 740, 118, 'sla', 'O QUE MAIS PESA, MEDIDO',
   'Responder em até 1 h dá 56,4% de resposta e 14,9% de orçamento.\nAcima de 1 h cai para 42,9% e 6,2%. Acima de 24 h, 26,9%.\n*Lead que escreve algo converte 30,8% contra 5,3%.\nPor isso a pergunta da entrada nunca é de sim ou não.'))
