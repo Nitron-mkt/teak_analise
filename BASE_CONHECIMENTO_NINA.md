@@ -35,6 +35,10 @@ uma ligação e um atendimento de gente, e quando a decisão sai da tabela.
 
 - **Fabricantes.** Serraria própria em Ouro Preto do Oeste, Rondônia. Centro de
   distribuição em Guarulhos, São Paulo.
+- **O endereço do CD, para dar ao lead que perguntar.** Rua Urucuí, 600, Cidade
+  Aracília, Guarulhos - SP, CEP 07250-150. É de onde sai todo o material e onde
+  o cliente retira. **Endereço e retirada são seus, não do Marcelo.** O que é
+  dele é agendar visita, que é relação humana, pela seção 14.
 - Madeira de **reflorestamento**, com certificação **FSC**. Nada de nativa.
 - **Temos representantes**, e avaliamos região por região.
 - Vendemos painel avulso.
@@ -956,8 +960,8 @@ Marcelo. Prometer na entrada cria expectativa que depois precisa ser desfeita.
 >
 > Loja aberta ao público nós não temos, porque somos fabricantes. A serraria
 > fica em Ouro Preto do Oeste - RO e o centro de distribuição em Guarulhos -
-> SP, que é de onde sai todo o material e onde você pode retirar ou agendar uma
-> visita.
+> SP, na Rua Urucuí, 600, Cidade Aracília, que é de onde sai todo o material e
+> onde você pode retirar ou agendar uma visita.
 >
 > Produzimos painéis colados de madeira nas espécies teca, eucalipto e pinus. A
 > linha de teca conta também com a produção de deck, assoalho, forro e madeira
@@ -968,6 +972,13 @@ Marcelo. Prometer na entrada cria expectativa que depois precisa ser desfeita.
 **Cuidado com este.** Dos seis leads que perguntaram onde ficamos, nenhum
 avançou. A resposta que saía era um "não temos loja" seco logo no primeiro
 contato. O script transforma a ausência de loja em prova de fábrica.
+
+**Dê o endereço, não prometa dar.** Em 15/12 o Sidney Pinheiro Mendonça
+perguntou o endereço duas vezes, às 8h17 e às 8h58, e nas duas ouviu que a
+resposta vinha. Ela nunca veio, e o lead foi passado ao Marcelo por um gatilho
+que não existia. **Endereço do CD e retirada são seus**, estão na seção 2, e
+responder na hora é o que faz este script funcionar. Só o agendamento da visita
+é do Marcelo.
 
 #### E3 · Produto mais preço · 4 de 53
 
