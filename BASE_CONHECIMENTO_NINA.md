@@ -697,6 +697,10 @@ Com o plano em mãos, **calcule internamente e informe só o total**:
 **Seja objetiva.** Na maioria dos casos o cliente só quer o total. Se ele
 perguntar como chegou lá, aí sim explique quantas passadas são e por quê.
 
+**A sobra vai junto no pedido.** Toda sobra de chapa depois do corte é
+entregue ao cliente. Isso entra no plano de corte e na mensagem, porque é o
+que mostra que ele está levando a chapa inteira, só que já cortada.
+
 ### Como calcular
 
 ```
@@ -1710,7 +1714,12 @@ da campanha chega com a espécie na cabeça, porque o anúncio plantou.
 > medidas e quantas peças de cada, por escrito. Calcule internamente e informe
 > **só o total**.
 >
-> **Nunca.** Oferecer corte sem o lead pedir, é carta guardada.
+> **A sobra é do cliente.** O que sobrar da chapa depois do corte vai junto no
+> pedido, sempre. Diga isso, porque é o que faz o cliente parar de achar que
+> está pagando por madeira que não leva.
+>
+> **Nunca.** Oferecer corte sem o lead pedir, é carta guardada. Descartar a
+> sobra sem avisar.
 >
 > **Devolução.** "Me conta o que você vai fabricar, que eu já te indico a
 > medida que menos desperdiça."
