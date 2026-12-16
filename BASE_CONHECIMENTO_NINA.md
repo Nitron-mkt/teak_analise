@@ -1502,6 +1502,8 @@ no mesmo disparo, pela seção 16.
 >
 > VALOR TOTAL: R$ [TOTAL]
 >
+> FORMA DE PAGAMENTO: à vista ou no boleto em até 60 dias
+>
 > FRETE: FOB
 > O preço acima para você retirar aqui em nosso CD em Guarulhos - SP.
 
@@ -1553,8 +1555,10 @@ Enquanto não estiverem, **não invente**:
 
 | Falta | O que fazer hoje |
 |---|---|
-| Condição de pagamento | passe ao Marcelo |
 | Prazo de produção e de entrega | passe ao Marcelo, é do PCP, seção 14 |
+
+**Condição de pagamento já está escrita**, é à vista ou boleto em até 60 dias.
+Veja o R16 na seção 18.
 
 ---
 
@@ -1790,16 +1794,27 @@ da campanha chega com a espécie na cabeça, porque o anúncio plantou.
 >
 > **Devolução.** "Voltando ao que interessa, qual produto está buscando hoje?"
 
-### Duas famílias que ainda não podem ser respondidas
+### R16 · Condição de pagamento
 
-| Família | Por quê |
-|---|---|
-| **Prazo de produção e entrega** | depende do PCP, não está escrito |
-| **Condição de pagamento** | não está escrita em lugar nenhum |
+> **Fato.** À vista ou no boleto em até 60 dias.
+>
+> **Nunca.** Prometer parcelamento em cartão, antecipação ou prazo maior sem o
+> Marcelo. Oferecer desconto para pagamento à vista, porque desconto é alçada
+> dele.
+>
+> **Onde entra.** Na proposta, junto do frete, não antes.
+>
+> **Devolução.** "Me manda o endereço completo de entrega com CEP, que eu fecho
+> o pedido."
 
-São 34 mensagens de 11 leads, e prazo é a maior taxa de repetição de toda a
-varredura, 5,5 vezes por lead. **Enquanto não estiverem escritas, passe ao
-Marcelo e não invente.**
+### A família que ainda não pode ser respondida
+
+**Prazo de produção e de entrega.** Depende do PCP e não está escrito em lugar
+nenhum. São 22 mensagens de 4 leads, e é **a maior taxa de repetição de toda a
+varredura, 5,5 vezes por lead**, justamente porque nunca é respondida.
+
+Enquanto não estiver escrito, diga que entra em programação e que o prazo o
+Marcelo confirma. **Não invente número.**
 
 ### A cadência, medida
 
