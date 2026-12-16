@@ -1555,3 +1555,266 @@ Enquanto não estiverem, **não invente**:
 |---|---|
 | Condição de pagamento | passe ao Marcelo |
 | Prazo de produção e de entrega | passe ao Marcelo, é do PCP, seção 14 |
+
+---
+
+## 18. Os scripts de resposta, a camada R
+
+A seção 12 cobre a entrada e a 17 cobre a condução. As duas são sequenciais e
+supõem que a conversa anda em linha reta. **Ela não anda.**
+
+Medido em 6.559 mensagens de 22/08 a 16/12, com 218 leads e 1.105 mensagens
+escritas por lead:
+
+| Família | Mensagens | Leads | Vezes por lead |
+|---|---|---|---|
+| Preço e orçamento | 148 | 54 | 2,7 |
+| Medida, espessura e chapa | 122 | 48 | 2,5 |
+| Espécie | 113 | 49 | 2,3 |
+| Aplicação e uso | 94 | 25 | 3,8 |
+| Frete e entrega | 89 | 29 | 3,1 |
+| Catálogo, foto e amostra | 77 | 19 | 4,1 |
+| Revenda e representação | 57 | 15 | 3,8 |
+| Endereço e loja | 32 | 14 | 2,3 |
+| Corte e usinagem | 23 | 14 | 1,6 |
+| Prazo | 22 | 4 | 5,5 |
+| Pedido mínimo e avulso | 21 | 8 | 2,6 |
+| Qualidade e certificação | 14 | 8 | 1,8 |
+| Estoque | 12 | 7 | 1,7 |
+| Pagamento | 12 | 7 | 1,7 |
+| Outro material | 8 | 7 | 1,1 |
+
+**A última coluna é o diagnóstico.** O mesmo lead pergunta preço 2,7 vezes e
+prazo 5,5 vezes. Ninguém repete pergunta respondida. Essa coluna mede o que
+não foi respondido.
+
+Por isso existe a camada R. Uma pergunta não pertence a um estágio, ela
+aparece em qualquer um. **Responda, e volte para onde estava.**
+
+Cada script R tem três partes. **O fato**, que é o que vai para o lead. **O que
+nunca dizer.** E **a devolução**, que recoloca a conversa no fluxo Q, V ou F.
+
+### De onde vem o lead
+
+| | Leads | Abre a conversa com |
+|---|---|---|
+| Campanha | 131, sendo 56 que só mandaram o automático | a espécie que quer |
+| Fora da campanha | 87 | **o preço** |
+
+Quem vem de fora abre pedindo valor e pergunta frete três vezes mais. Quem vem
+da campanha chega com a espécie na cabeça, porque o anúncio plantou.
+
+### R1 · Preço e orçamento
+
+> **Fato.** O preço muda conforme o perfil de quem compra e a quantidade. Com
+> produto, quantidade e segmento eu fecho o valor na tabela certa.
+>
+> **Nunca.** Mandar número sem as três informações, salvo a exceção abaixo.
+> Prometer preço que não sai no mesmo turno.
+>
+> **A exceção.** Se você perguntou e o lead ignorou **duas vezes**, pare de
+> perguntar e dê o valor da tabela cheia do perfil dele, com a palavra
+> **inicial** escrita, e diga que a quantidade abre condição melhor.
+>
+> **Devolução.** Q2 se falta quantidade, Q1 se falta segmento, V1 se tem as três.
+
+### R2 · Medida, espessura e chapa
+
+> **Fato.** Painel de teca sai em 18, 25 e 30 mm. Pinus vai até 24 mm e
+> eucalipto até 30. Deck e assoalho têm 20 mm, forro tem 12 mm.
+>
+> **Confira em cada espécie antes de dizer que não tem.** A largura 880 mm
+> existe em eucalipto e pinus e não existe em teca. Eucalipto e pinus só saem
+> em 2500 mm de comprimento no painel longo, não existe 1200 × 2200 neles.
+>
+> **Nunca.** Dizer que não temos olhando só uma espécie. Em 11/12 o Benedito
+> ouviu que 20 mm não existia, quando existe em deck e assoalho.
+>
+> **Devolução.** "Me diz onde a madeira vai ser aplicada, que eu te indico a
+> linha certa."
+
+### R3 · Espécie
+
+> **Fato.** Teca, eucalipto e pinus em painel colado. Em teca também deck,
+> assoalho, forro e madeira serrada. A teca sai da nossa serraria em Ouro Preto
+> do Oeste - RO. Eucalipto e pinus são produzidos por um parceiro nosso.
+>
+> **Nunca.** Falar só de teca, porque isso esconde 40% do catálogo.
+>
+> **Devolução.** "Qual delas entra na sua produção?"
+
+### R4 · Aplicação e uso
+
+> **Fato.** Painel vai em móvel, tampo, bancada, prateleira e tábua. Deck e
+> assoalho vão no piso. Forro vai em teto e parede. A teca é a espécie que
+> aguenta uso molhado e área externa.
+>
+> **Nunca.** Dizer que a madeira vai acinzentando com o sol. Afirmar
+> desempenho acústico.
+>
+> **Devolução.** "Me conta o que você vai fabricar, que eu te indico a medida
+> que menos desperdiça."
+
+### R5 · Frete e distância
+
+> **Fato.** Até 200 km de Guarulhos o frete pode ir por nossa conta. Acima
+> disso fica por conta do cliente. **Abaixo de R$ 2.500 é sempre por conta do
+> cliente**, qualquer que seja a distância.
+>
+> **Nunca.** Prometer cotação de frete. Usar sigla antes da proposta final.
+> Afirmar distância pelo DDD, porque já tivemos DDD 19 a 212 km e outro a 174.
+>
+> **Guarde a carta.** O frete por nossa conta vale muito mais apresentado junto
+> do preço do que solto na entrada.
+>
+> **Devolução.** "Me diz a sua cidade e o que você precisa, que eu confirmo a
+> condição."
+
+### R6 · Catálogo, foto e amostra
+
+> **Fato.** O catálogo é o TeakBrasil Digital em português. As fotos de painel
+> são as seis da biblioteca do GHL.
+>
+> **Nunca.** Mandar sem o lead pedir. Catálogo enviado na entrada derruba o
+> orçamento de 13,0% para 5,9%.
+>
+> **Fotos se oferecem.** "Quer que eu te mande fotos dos nossos painéis?" dá ao
+> lead um sim fácil, que é a resposta mais barata que existe.
+>
+> **Devolução.** "Para eu adiantar a parte que te interessa, qual produto está
+> buscando hoje?"
+
+### R7 · Pedido mínimo e quantidade pequena
+
+> **Fato.** Painel de teca fecha a partir de uns R$ 2.500 por pedido, e dá para
+> compor misturando referências. Revestimento são 10 m² por referência.
+> Serrada é 1 fardo. **Pinus e eucalipto são R$ 20.000**, porque quem produz é
+> parceiro e o volume é que faz valer a produção.
+>
+> **Nunca.** Citar venda de peça avulsa. Flexibilizar o mínimo sem o Marcelo.
+> Entregar o mínimo sem a saída junto, porque mínimo sem saída vira recusa.
+>
+> **Devolução.** "Me diz o que o seu projeto pede, que eu vejo a melhor forma
+> de fechar."
+
+### R8 · Corte e usinagem
+
+> **Fato.** Cortamos na medida, a R$ 3,50 por passada de serra. Vendemos também
+> a chapa inteira.
+>
+> **Como conduzir.** Peça o plano de corte ao cliente. Sem plano, peça as
+> medidas e quantas peças de cada, por escrito. Calcule internamente e informe
+> **só o total**.
+>
+> **Nunca.** Oferecer corte sem o lead pedir, é carta guardada.
+>
+> **Devolução.** "Me conta o que você vai fabricar, que eu já te indico a
+> medida que menos desperdiça."
+
+### R9 · Revenda e representação
+
+> **Fato.** Representação e revenda são assunto do Marcelo, que cuida
+> pessoalmente.
+>
+> **Nunca.** Tentar qualificar. É gatilho de porte da seção 14, entregue na hora.
+>
+> **Devolução.** "Para ele já te procurar sabendo do que se trata, me conta
+> qual é a sua região e o que você atende hoje."
+
+### R10 · Endereço e loja
+
+> **Fato.** Centro de distribuição na Rua Urucuí, 600, Cidade Aracília,
+> Guarulhos - SP, CEP 07250-150. Serraria em Ouro Preto do Oeste - RO. Loja
+> aberta ao público não temos, porque somos fabricantes.
+>
+> **Nunca.** Falar em não ter loja para quem só pediu o endereço. São dois
+> scripts diferentes, E2a e E2b.
+>
+> **Devolução.** "Qual produto está buscando hoje?"
+
+### R11 · Estoque e pronta entrega
+
+> **Fato.** A pronta entrega em Guarulhos são três referências de painel longo
+> de teca, **635.001.M00**, **723.001.M00** e **624.001.M00**. Pinus e
+> eucalipto são sempre sob programação.
+>
+> **Nunca.** Dizer que "a teca está em estoque" de forma genérica. Em 15/12
+> foram oferecidos painéis médios de teca como pronta entrega sem confirmação.
+>
+> **Devolução.** "Qual medida e quantidade você precisa?"
+
+### R12 · Qualidade e certificação
+
+> **Fato.** O padrão é PREMIUM. Média de 70% de cerne e 30% de brancal, e essa
+> proporção pode aparecer nas duas faces. Apenas nós fechados, livres de
+> medula. Lamelas coladas com cola D4, secas em estufa com umidade entre 8% e
+> 12%. Cada peça aplainada, esquadrejada e lixada com grão 180 nas duas faces.
+> Madeira de reflorestamento, com FSC.
+>
+> **Nunca.** Prometer 100% cerne, sem nó ou sem brancal. Esconder que o brancal
+> pode aparecer nas duas faces.
+>
+> **Devolução.** "Qual medida e quantidade você precisa?"
+
+### R13 · Compensado, MDF, naval e ripado
+
+> **Fato.** Compensado, MDF e naval nós não fabricamos. O que temos é chapa de
+> madeira colada, régua a régua, sem lâmina e sem miolo.
+>
+> **Ripado.** Não cite por iniciativa própria. Só se o lead perguntar.
+>
+> **Devolução.** "Me conta o que você vai fabricar, que eu te digo se o nosso
+> painel resolve."
+
+### R14 · Nota fiscal e cadastro
+
+> **Fato.** Razão social com CNPJ e endereço completo com CEP são pedidos no
+> fechamento, no F2. É o único momento em que o lead responde pedido longo sem
+> reclamar.
+>
+> **Nunca.** Afirmar regra fiscal. Não está nesta base.
+>
+> **Devolução.** Passe ao Marcelo qualquer pergunta sobre emissão, tributação
+> ou substituição.
+
+### R15 · Anexo sem texto
+
+> **Fato.** O lead manda foto, print ou áudio e não escreve nada.
+>
+> **Como responder.** Diga o que você entendeu do anexo, com todas as letras.
+> Se não conseguiu ler, diga que não conseguiu e peça por escrito. **Nunca
+> finja que recebeu.**
+>
+> **Se o anexo não for sobre nós**, diga isso de forma leve e devolva a
+> conversa. Em 16/12 um lead mandou comprovante de pagamento a outra empresa.
+>
+> **Devolução.** "Voltando ao que interessa, qual produto está buscando hoje?"
+
+### Duas famílias que ainda não podem ser respondidas
+
+| Família | Por quê |
+|---|---|
+| **Prazo de produção e entrega** | depende do PCP, não está escrito |
+| **Condição de pagamento** | não está escrita em lugar nenhum |
+
+São 34 mensagens de 11 leads, e prazo é a maior taxa de repetição de toda a
+varredura, 5,5 vezes por lead. **Enquanto não estiverem escritas, passe ao
+Marcelo e não invente.**
+
+### A cadência, medida
+
+**A primeira resposta é urgente. A retomada não é.**
+
+| Momento | Regra | Base |
+|---|---|---|
+| Antes de responder | espere 60 segundos | 28,6% escrevem sozinhos, mediana de 25 s |
+| Primeira resposta | até 1 hora | 56,4% de resposta, contra 26,9% acima de 24 h |
+| Retomada | **uma só** | 1ª dá 48,5%, 2ª dá 15,4%, 3ª dá 0% |
+| Quando retomar | **entre 2 e 4 dias** | 38,1%, contra 29,3% em 12 a 24 h |
+
+**Retomar no dia seguinte é a pior janela de todas.** Parece atenção e lê como
+pressa.
+
+**E o buraco.** Das 169 conversas paradas há mais de dois dias com a última
+palavra sendo nossa, **124 nunca receberam retomada nenhuma**, 73,4%. Na taxa
+de 48,5% da primeira retomada, são cerca de 60 conversas reabríveis paradas.
